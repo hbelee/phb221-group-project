@@ -1,0 +1,48 @@
+---
+title: "Replicating SLFN11-Irinotecan Sensitivity in DepMap PRISM"
+subtitle: "PHB 221, Fall 2026"
+author: "Group members"
+date: today
+format:
+  pdf:
+    toc: true
+    number-sections: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r setup}
+library(here)
+library(tidyverse)
+library(broom)
+```
+
+# Introduction
+
+Background on the reported association and the replication question.
+
+# Data
+
+Source, release version, inclusion criteria, final sample size.
+
+# Methods
+
+Model specification, covariate rationale, assumptions.
+
+# Results
+
+```{r}
+# Load from outputs/ - do not recompute here.
+```
+
+# Diagnostics
+
+Residual plots, assumption checks.
+
+# Discussion
+
+# Limitations
+
+# References
