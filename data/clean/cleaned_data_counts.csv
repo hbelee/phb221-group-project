@@ -1,8 +1,0 @@
-step,n,dropped_this_step,total_dropped,pct_dropped_of_start
-Starting cell lines (PRISM file),720,,0,0
-Have irinotecan response,720,0,0,0
-Also have SLFN11 expression,714,6,6,0.8
-Also have cancer type (main analysis sample),714,0,6,0.8
-Also have doubling time (M3 subset),531,183,189,26.2
-Starting rows (expression file),2314,,0,0
-One row per cell line (DepMap default),2130,184,184,8
