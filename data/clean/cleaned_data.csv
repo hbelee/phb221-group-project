@@ -1,0 +1,721 @@
+ModelID,auc_irinotecan,slfn11,lineage_raw,doubling_time,complete_main,cell_line_name,ccle_name,primary_disease,subtype,age,sex,growth_pattern,primary_or_metastasis
+ACH-000001,0.2858926505,1.6146109,Ovary/Fallopian Tube,,TRUE,NIH:OVCAR-3,NIHOVCAR3_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,60,Female,Adherent,Metastatic
+ACH-000004,0.2163649207,5.824554,Myeloid,50,TRUE,HEL,HEL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,"AML, NOS",30,Male,Suspension,Primary
+ACH-000005,0.2654930216,6.9139185,Myeloid,50,TRUE,HEL 92.1.7,HEL9217_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,30,Male,Mixed,""
+ACH-000006,0.6926680208,6.321138,Myeloid,,TRUE,MONO-MAC-6,MONOMAC6_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,64,Male,Suspension,Primary
+ACH-000007,0.4975221247,0.05002937,Bowel,40,TRUE,LS513,LS513_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,63,Male,Adherent,Primary
+ACH-000008,0.6467674196,4.1438913,Skin,,TRUE,A101D,A101D_SKIN,Melanoma,Melanoma,56,Male,Adherent,Primary
+ACH-000011,0.6842959379,0.17202915,Bladder/Urinary Tract,32,TRUE,253J,253J_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,53,Male,Adherent,Metastatic
+ACH-000012,0.5392554436,2.5652268,Lung,71,TRUE,HCC-827,HCC827_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,39,Female,Adherent,Primary
+ACH-000013,0.2625850815,1.582898,Ovary/Fallopian Tube,52,TRUE,ONCO-DG-1,ONCODG1_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,60,Female,Adherent,Metastatic
+ACH-000014,0.6140259181,4.203217,Skin,66,TRUE,Hs 294T,HS294T_SKIN,Melanoma,Melanoma,56,Male,Adherent,Metastatic
+ACH-000015,0.5531317668,4.464799,Lung,46,TRUE,NCI-H1581,NCIH1581_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,44,Male,Adherent,Primary
+ACH-000018,0.5032234695,5.822065,Bladder/Urinary Tract,34,TRUE,T24,T24_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,82,Female,Adherent,Primary
+ACH-000019,0.7431422452,0.14649491,Breast,140,TRUE,MCF-7,MCF7_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,69,Female,Adherent,Metastatic
+ACH-000021,0.5418260685,4.764314,Lung,50,TRUE,NCI-H1693,NCIH1693_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,55,Female,Adherent,Metastatic
+ACH-000022,0.7850930533,0.15844691,Pancreas,99.29,TRUE,PA-TU-8988S,PATU8988S_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,64,Female,Adherent,Metastatic
+ACH-000023,0.5387525928,0.3634795,Pancreas,,TRUE,PA-TU-8988T,PATU8988T_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,64,Female,Adherent,Metastatic
+ACH-000025,0.1488287638,5.683907,CNS/Brain,50.225,TRUE,CH-157MN,CH157MN_CENTRAL_NERVOUS_SYSTEM,Meningothelial Tumor,Meningioma,41,Female,Mixed,Primary
+ACH-000026,0.7034524306,1.7753878,Bladder/Urinary Tract,45,TRUE,253J-BV,253JBV_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,53,Male,Mixed,Metastatic
+ACH-000027,0.684714763,4.112867,CNS/Brain,,TRUE,GOS-3,GOS3_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",64,Male,Adherent,Primary
+ACH-000030,0.5090956177,0.3812557,Lung,47,TRUE,PC-14,PC14_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,45,Male,Adherent,Primary
+ACH-000035,0.85432863,0.5968359,Lung,43,TRUE,NCI-H1650,NCIH1650_LUNG,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,27,Male,Adherent,Metastatic
+ACH-000036,0.5184346652,5.1641545,CNS/Brain,55,TRUE,U343,U343_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",64,Male,Adherent,Primary
+ACH-000037,0.5831316255,3.454214,Soft Tissue,47,TRUE,S-117,S117_THYROID,"Sarcoma, NOS","Sarcoma, NOS",47,Female,Adherent,""
+ACH-000039,0.6526853988,7.357684,Bone,48,TRUE,SK-N-MC,SKNMC_BONE,Ewing Sarcoma,Ewing Sarcoma,14,Female,Adherent,Metastatic
+ACH-000040,0.5304623216,5.5509067,CNS/Brain,65,TRUE,U-118 MG,U118MG_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant",47,Male,Adherent,Primary
+ACH-000041,0.2092496127,7.249578,Bone,63,TRUE,RD-ES,RDES_BONE,Ewing Sarcoma,Ewing Sarcoma,19,Male,Mixed,Primary
+ACH-000042,0.5840968178,0.24381164,Pancreas,50,TRUE,Panc 02.03,PANC0203_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,70,Female,Adherent,Primary
+ACH-000046,0.4584397605,6.384851,Kidney,,TRUE,ACHN,ACHN_KIDNEY,Renal Cell Carcinoma,Papillary Renal Cell Carcinoma,22,Male,Adherent,Metastatic
+ACH-000047,0.5543558918,,Esophagus/Stomach,82,FALSE,GCIY,GCIY_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,39,Female,Adherent,Metastatic
+ACH-000048,0.4395847935,5.728775,Ovary/Fallopian Tube,36,TRUE,TOV-112D,TOV112D_OVARY,Ovarian Epithelial Tumor,Endometrioid Ovarian Cancer,42,Female,Adherent,Primary
+ACH-000051,0.2453094537,0.20267473,Soft Tissue,,TRUE,TE 617.T,TE617T_SOFT_TISSUE,Rhabdomyosarcoma,Rhabdomyosarcoma,1,Female,Unknown,Primary
+ACH-000052,0.7244310843,6.5262065,Bone,28,TRUE,A-673,A673_BONE,Ewing Sarcoma,Ewing Sarcoma,15,Female,Adherent,Primary
+ACH-000053,0.24462108,0.12633725,Lymphoid,48.6,TRUE,KARPAS-299,KARPAS299_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature T and NK Neoplasms,Anaplastic Large-Cell Lymphoma ALK Positive,25,Male,Suspension,""
+ACH-000054,0.5199995349,2.5050118,Soft Tissue,100,TRUE,HT-1080,HT1080_SOFT_TISSUE,Fibrosarcoma,Fibrosarcoma,35,Male,Adherent,Metastatic
+ACH-000056,0.1344506435,2.2077587,Lymphoid,,TRUE,DOHH-2,DOHH2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",60,Male,Suspension,Metastatic
+ACH-000059,0.645400921,7.198828,Lymphoid,,TRUE,SUP-B15,SUPB15_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,9,Male,Suspension,Primary
+ACH-000060,0.6013193632,4.6969066,Pancreas,53,TRUE,Panc 10.05,PANC1005_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,81,Male,Adherent,Primary
+ACH-000061,0.5567275255,2.0024073,Lymphoid,,TRUE,HH,HH_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Non-Hodgkin Lymphoma,Mature T and NK Neoplasms,61,Male,Suspension,""
+ACH-000062,0.4216002485,4.3419075,Lung,,TRUE,RERF-LC-MS,RERFLCMS_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Male,Adherent,Primary
+ACH-000065,0.2326001652,5.437018,Myeloid,,TRUE,OCI-AML5,OCIAML5_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,77,Male,Suspension,Primary
+ACH-000066,0.6008837396,0.33885795,Lung,,TRUE,HCC4006,HCC4006_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,50,Male,Adherent,Metastatic
+ACH-000067,0.5359715814,4.4646683,CNS/Brain,55,TRUE,Hs 683,HS683_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,Adult-Type Diffuse Glioma,76,Male,Adherent,Primary
+ACH-000069,0.5263296824,1.0542512,Lymphoid,,TRUE,Hs 611.T,HS611T_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Hodgkin Lymphoma,Hodgkin Lymphoma,48,Female,Suspension,""
+ACH-000070,0.3477111593,6.092396,Lymphoid,55,TRUE,697,697_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,12,Male,Suspension,Primary
+ACH-000072,0.4379007898,0.22650607,Myeloid,,TRUE,MEG-01,MEG01_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",55,Male,Suspension,""
+ACH-000073,0.3942320261,5.6088095,Lymphoid,,TRUE,GRANTA-519,GRANTA519_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Mantle Cell Lymphoma,58,Female,Suspension,Primary
+ACH-000074,0.865997459,6.032092,Myeloid,90.4,TRUE,KU812,KU812_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",38,Male,Adherent,Primary
+ACH-000075,0.3774678231,3.5325413,CNS/Brain,70,TRUE,U-87 MG,U87MG_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",44,Male,Adherent,Primary
+ACH-000076,0.7074244978,0.28973415,Myeloid,88,TRUE,NCO2,NCO2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",35,Female,Suspension,Primary
+ACH-000078,0.315016593,0.1365891,Peripheral Nervous System,142,TRUE,MHH-NB-11,MHHNB11_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,4,Male,Mixed,Metastatic
+ACH-000080,0.6319528002,0.101495445,Myeloid,,TRUE,BDCM,BDCM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Monoblastic/Monocytic Leukemia,,Male,Mixed,""
+ACH-000081,0.9195286663,5.2224107,Myeloid,,TRUE,GDM-1,GDM1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,66,Female,Suspension,Primary
+ACH-000082,0.6694631043,0.1151518,Bone,73,TRUE,"G-292, clone A141B1",G292CLONEA141B1_BONE,Osteosarcoma,Osteosarcoma,9,Female,Adherent,Primary
+ACH-000086,0.5821083888,3.0255888,Pleura,43,TRUE,ACC-MESO-1,ACCMESO1_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Epithelioid Type",61,Female,Adherent,""
+ACH-000087,0.3527024644,6.606488,Bone,48.635,TRUE,SK-ES-1,SKES1_BONE,Ewing Sarcoma,Ewing Sarcoma,18,Male,Mixed,Primary
+ACH-000090,0.6245588193,2.6951942,Prostate,54,TRUE,PC-3,PC3_PROSTATE,Prostate Adenocarcinoma,Prostate Adenocarcinoma,62,Male,Adherent,Metastatic
+ACH-000092,0.3871869647,5.7097206,Pleura,81,TRUE,NCI-H2452,NCIH2452_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Biphasic Type",,Male,Adherent,Metastatic
+ACH-000093,0.4944667252,0.032335043,Pancreas,87,TRUE,Panc 05.04,PANC0504_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,77,Female,Adherent,Primary
+ACH-000094,0.4645659549,0.16340083,Pancreas,,TRUE,HPAF-II,HPAFII_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,44,Male,Adherent,Metastatic
+ACH-000096,0.4807254433,0.21320292,Kidney,72,TRUE,G-401,G401_SOFT_TISSUE,Rhabdoid Cancer,Rhabdoid Cancer,0,Male,Adherent,Primary
+ACH-000097,0.6221282699,0.3584829,Breast,90,TRUE,ZR-75-1,ZR751_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,63,Female,Adherent,Metastatic
+ACH-000098,0.5747897972,3.9362044,CNS/Brain,49,TRUE,GAMG,GAMG_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",42,Female,Adherent,Primary
+ACH-000099,0.6675261875,0.123286106,Peripheral Nervous System,35,TRUE,SIMA,SIMA_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,1,Male,Adherent,Primary
+ACH-000101,0.2712228178,6.40277,Lymphoid,30,TRUE,KE-37,KE37_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,27,Male,Suspension,Primary
+ACH-000102,0.6061480631,0.28326753,CNS/Brain,,TRUE,GMS-10,GMS10_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",49,Male,Adherent,Primary
+ACH-000105,0.7652469579,6.804712,Lymphoid,,TRUE,ALL-SIL,ALLSIL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,17,Male,Suspension,Primary
+ACH-000107,0.8288232407,0.15705664,Pancreas,,TRUE,Capan-2,CAPAN2_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,56,Male,Adherent,Primary
+ACH-000108,0.7901105467,0.30535537,Pancreas,56,TRUE,KP-3,KP3_PANCREAS,Adenosquamous Carcinoma of the Pancreas,Adenosquamous Carcinoma of the Pancreas,75,Male,Adherent,Metastatic
+ACH-000113,0.2682705785,6.3787684,Myeloid,40,TRUE,OCI-AML2,OCIAML2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,65,Male,Suspension,Primary
+ACH-000117,0.7529795877,2.442941,Breast,,TRUE,EFM-192A,EFM192A_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,46,Female,Adherent,Metastatic
+ACH-000118,0.6086063663,0.6569365,Pancreas,91,TRUE,HUP-T3,HUPT3_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,66,Male,Adherent,Metastatic
+ACH-000120,0.5375802913,1.451008,Peripheral Nervous System,72,TRUE,CHP-212,CHP212_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,1,Male,Adherent,Primary
+ACH-000122,0.8437627391,4.831695,Lymphoid,,TRUE,SUP-T11,SUPT11_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,74,Male,Suspension,""
+ACH-000123,0.3807690188,0.088394016,Ovary/Fallopian Tube,33,TRUE,COV434,COV434_OVARY,Ovarian Epithelial Tumor,Small Cell Carcinoma of the Ovary,26,Female,Adherent,Primary
+ACH-000124,0.224831455,5.9000506,Lymphoid,,TRUE,OCI-LY-19,OCILY19_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",27,Female,Suspension,Primary
+ACH-000129,0.5540722647,5.5751762,Cervix,,TRUE,NCI-H1341,NCIH1341_LUNG,Small Cell Neuroendocrine Carcinoma of the Cervix,Small Cell Neuroendocrine Carcinoma of the Cervix,26,Female,Suspension,Metastatic
+ACH-000132,0.5336975797,4.597936,Ovary/Fallopian Tube,70,TRUE,JHOS-2,JHOS2_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,45,Female,Adherent,Primary
+ACH-000133,0.526309176,5.981154,Fibroblast,62,TRUE,Hs 729,HS729_SOFT_TISSUE,Non-Cancerous,Fibroblast,74,Male,Adherent,Primary
+ACH-000137,0.5815877028,6.620469,CNS/Brain,32,TRUE,8-MG-BA,8MGBA_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",54,Female,Adherent,Primary
+ACH-000138,0.480501731,3.8447974,Pancreas,48,TRUE,CFPAC-1,CFPAC1_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,26,Male,Adherent,Metastatic
+ACH-000139,0.5608834753,4.4064007,Pancreas,,TRUE,Panc 03.27,PANC0327_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,65,Female,Adherent,Primary
+ACH-000141,0.9695890896,0.08581485,Biliary Tract,57,TRUE,SNU-308,SNU308_BILIARY_TRACT,Intracholecystic Papillary Neoplasm,"Gallbladder Adenocarcinoma, NOS",,Unknown,Adherent,Primary
+ACH-000142,0.4881092055,3.757226,Bladder/Urinary Tract,98,TRUE,CAL-29,CAL29_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,80,Female,Adherent,Primary
+ACH-000144,0.5598010224,5.241558,Esophagus/Stomach,,TRUE,RERF-GC-1B,RERFGC1B_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,41,Male,Adherent,Metastatic
+ACH-000146,0.7839892787,6.3190126,Myeloid,72,TRUE,THP-1,THP1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,1,Male,Suspension,Primary
+ACH-000147,0.4906098549,4.636584,Breast,58.635,TRUE,T-47D,T47D_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,54,Female,Adherent,Metastatic
+ACH-000149,0.7226019379,0.053104382,Peripheral Nervous System,,TRUE,SK-N-SH,SKNSH_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,4,Female,Adherent,Metastatic
+ACH-000151,0.2494505618,5.304526,Lymphoid,90,TRUE,JM1,JM1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,,Male,Suspension,Primary
+ACH-000152,0.4187732777,4.7077346,CNS/Brain,61,TRUE,M059K,M059K_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",33,Male,Adherent,Primary
+ACH-000153,0.567959442,5.5466137,Pleura,32,TRUE,NCI-H2052,NCIH2052_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Sarcomatoid Type",65,Male,Adherent,Metastatic
+ACH-000155,0.5563531218,4.3750186,Pancreas,,TRUE,SW 1990,SW1990_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,56,Male,Adherent,Primary
+ACH-000159,0.6883264488,3.8894346,Kidney,44,TRUE,OS-RC-2,OSRC2_KIDNEY,Renal Cell Carcinoma,Renal Clear Cell Carcinoma,52,Male,Adherent,Primary
+ACH-000160,0.1817730128,0.054287262,CNS/Brain,39,TRUE,BT-12,BT12_SOFT_TISSUE,Embryonal Tumor,Atypical Teratoid/Rhabdoid Tumor,0,Female,Adherent,Primary
+ACH-000161,0.7846399339,0.19584143,Lung,65,TRUE,COR-L105,CORL105_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Male,Adherent,Metastatic
+ACH-000163,0.5453441039,5.0710635,Head and Neck,40,TRUE,SW579,SW579_THYROID,Head and Neck Squamous Cell Carcinoma,Head and Neck Squamous Cell Carcinoma,59,Male,Adherent,Primary
+ACH-000164,0.6639021041,4.84712,Pancreas,45,TRUE,PANC-1,PANC1_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,56,Male,Adherent,Primary
+ACH-000168,0.4843050342,5.514479,Myeloid,58.77,TRUE,NOMO-1,NOMO1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Monoblastic/Monocytic Leukemia,31,Female,Suspension,Primary
+ACH-000169,0.4574493696,4.203154,Soft Tissue,40,TRUE,RD,RD_SOFT_TISSUE,Rhabdomyosarcoma,Embryonal Rhabdomyosarcoma,7,Female,Adherent,Primary
+ACH-000171,0.5403623228,1.0977051,Kidney,,TRUE,VMRC-RCZ,VMRCRCZ_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,,Unknown,Adherent,Primary
+ACH-000172,0.4775202193,0.07955766,Soft Tissue,42,TRUE,TM-87,TM87_SOFT_TISSUE,Rhabdoid Cancer,Extrarenal Rhabdoid Cancer,1,Male,Adherent,Metastatic
+ACH-000174,0.4645527088,5.854831,Thyroid,55,TRUE,CAL-62,CAL62_THYROID,Anaplastic Thyroid Cancer,Anaplastic Thyroid Cancer,70,Female,Adherent,Primary
+ACH-000176,0.5546093404,4.7325354,Lung,,TRUE,LOU-NH91,LOUNH91_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,64,Female,Adherent,Primary
+ACH-000178,0.954540182,0.24495889,Pancreas,44,TRUE,Hs 766T,HS766T_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,64,Male,Adherent,Metastatic
+ACH-000181,0.2321307655,0.33690947,Head and Neck,,TRUE,SCC-9,SCC9_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,25,Male,Adherent,Primary
+ACH-000182,0.6657134985,4.981679,Ampulla of Vater,100,TRUE,SNU-869,SNU869_BILIARY_TRACT,Ampullary Carcinoma,Ampullary Carcinoma,,Unknown,Mixed,Primary
+ACH-000183,0.2535569155,0.25417557,Lymphoid,52.81,TRUE,L-363,L363_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,36,Female,Suspension,Primary
+ACH-000186,0.4757752652,0.059634928,Lung,,TRUE,NCI-H2444,NCIH2444_LUNG,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,,Male,Adherent,Primary
+ACH-000188,0.5394603151,3.1602747,Head and Neck,68,TRUE,SCC-25,SCC25_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,70,Male,Adherent,Primary
+ACH-000189,0.6010212674,4.779286,Kidney,61,TRUE,RCC10RGB,RCC10RGB_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,,Male,Adherent,Primary
+ACH-000190,0.2323682669,5.6348343,Myeloid,36,TRUE,HD-MY-Z,HDMYZ_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,29,Male,Adherent,""
+ACH-000191,0.5972770473,2.7372174,Thyroid,45,TRUE,BHT-101,BHT101_THYROID,Anaplastic Thyroid Cancer,Anaplastic Thyroid Cancer,63,Female,Adherent,Metastatic
+ACH-000192,0.411613537,0.1398545,Uterus,,TRUE,MFE-280,MFE280_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,77,Female,Adherent,Primary
+ACH-000193,0.6809221128,0.7534531,Lymphoid,,TRUE,KARPAS-620,KARPAS620_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,77,Female,Suspension,Primary
+ACH-000197,0.4515107152,7.9362845,Lymphoid,51.43,TRUE,TALL-1,TALL1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,28,Male,Suspension,Primary
+ACH-000198,0.876939267,5.876858,Myeloid,30,TRUE,EOL-1,EOL1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,33,Male,Suspension,Primary
+ACH-000201,0.4184239458,0.31091475,Kidney,,TRUE,A-204,A204_SOFT_TISSUE,Rhabdoid Cancer,Rhabdoid Cancer,1,Female,Adherent,Primary
+ACH-000202,0.3392877572,0.17435528,Bowel,96,TRUE,COLO-320,COLO320_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,55,Female,Adherent,Primary
+ACH-000204,0.5661809816,0.283162,Lymphoid,57,TRUE,LP-1,LP1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,56,Female,Mixed,Primary
+ACH-000205,0.6965020576,0.1963137,Pancreas,,TRUE,PK-59,PK59_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,66,Female,Adherent,Metastatic
+ACH-000206,0.3134270068,0.022325197,Lymphoid,35,TRUE,C8166,C8166_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Non-Cancerous,"Transformed cell line, B lymphoblast",0,Male,Suspension,""
+ACH-000207,0.4451230536,3.0092702,Head and Neck,165,TRUE,Detroit 562,DETROIT562_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oropharynx Squamous Cell Carcinoma,,Female,Adherent,Metastatic
+ACH-000208,0.4143405444,5.8271866,CNS/Brain,45,TRUE,U-178,U178_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant",56,Male,Adherent,Primary
+ACH-000209,0.6838116308,0.4924521,Biliary Tract,78,TRUE,SNU-1079,SNU1079_BILIARY_TRACT,Intraductal Papillary Neoplasm of the Bile Duct,Intrahepatic Cholangiocarcinoma,,Male,Adherent,Primary
+ACH-000210,0.4281151237,5.2793374,Bone,48,TRUE,CADO-ES1,CADOES1_BONE,Ewing Sarcoma,Ewing Sarcoma,19,Female,Suspension,Metastatic
+ACH-000211,0.4736455108,5.834992,CNS/Brain,73,TRUE,Daoy,DAOY_CENTRAL_NERVOUS_SYSTEM,Embryonal Tumor,"Medulloblastoma, NOS",4,Male,Adherent,Primary
+ACH-000212,0.5422922,0.13593669,Breast,45,TRUE,CAL-120,CAL120_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,43,Female,Adherent,Metastatic
+ACH-000213,0.2287921717,4.4295425,Pancreas,,TRUE,HUP-T4,HUPT4_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,60,Male,Adherent,Metastatic
+ACH-000215,0.6757903025,4.28827,CNS/Brain,36,TRUE,LN382,LN382_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",67,Male,Adherent,Primary
+ACH-000217,0.7510061923,0.028303219,Liver,50,TRUE,JHH-6,JHH6_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,57,Female,Adherent,Primary
+ACH-000218,0.3820229941,5.5613446,Myeloid,,TRUE,PL-21,PL21_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,AML with Myelodysplasia-Related Changes,24,Male,Suspension,Primary
+ACH-000219,0.4128280352,4.295833,Skin,26,TRUE,A-375,A375_SKIN,Melanoma,Melanoma,54,Female,Adherent,Primary
+ACH-000221,0.6147100193,3.2685049,Liver,51,TRUE,SNU-398,SNU398_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,42,Male,Adherent,Primary
+ACH-000222,0.6706118675,0.15877779,Pancreas,50,TRUE,AsPC-1,ASPC1_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,62,Female,Adherent,Metastatic
+ACH-000223,0.6614000911,0.25856474,Breast,80,TRUE,HCC1937,HCC1937_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,24,Female,Adherent,Primary
+ACH-000227,0.9212441121,0.1018867,Peripheral Nervous System,90,TRUE,KP-N-YN,KPNYN_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,2,Male,Adherent,Metastatic
+ACH-000228,0.4935189537,3.1862676,Head and Neck,48,TRUE,BICR 31,BICR31_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,,Male,Adherent,Primary
+ACH-000232,0.4080713744,6.0212708,CNS/Brain,33,TRUE,U-251 MG,U251MG_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant",75,Male,Adherent,Primary
+ACH-000233,0.2380588535,5.19915,Lymphoid,54,TRUE,DEL,DEL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature T and NK Neoplasms,Anaplastic Large-Cell Lymphoma ALK Positive,12,Male,Suspension,""
+ACH-000235,0.6385327558,2.8188853,Pancreas,48,TRUE,Panc 04.03,PANC0403_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,70,Male,Adherent,Primary
+ACH-000237,0.4902215926,0.682256,Ovary/Fallopian Tube,29,TRUE,JHOM-1,JHOM1_OVARY,Ovarian Epithelial Tumor,Mucinous Ovarian Cancer,88,Female,Adherent,Primary
+ACH-000239,0.6275183886,0.10500484,Esophagus/Stomach,35,TRUE,HuG1-N,HUG1N_STOMACH,Esophagogastric Adenocarcinoma,Tubular Stomach Adenocarcinoma,55,Male,Mixed,Metastatic
+ACH-000242,0.6569757073,3.7262645,Bladder/Urinary Tract,50,TRUE,RT4,RT4_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,63,Male,Adherent,Primary
+ACH-000243,0.6083114749,3.532554,Pancreas,37,TRUE,DAN-G,DANG_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,68,Female,Adherent,Primary
+ACH-000244,0.9152953843,4.231294,CNS/Brain,72,TRUE,DK-MG,DKMG_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",67,Female,Adherent,Primary
+ACH-000248,0.6077666092,4.786748,Breast,38,TRUE,AU565,AU565_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,43,Female,Adherent,Metastatic
+ACH-000249,0.3746180272,0.06042652,Bowel,,TRUE,CL-11,CL11_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,,Male,Adherent,Primary
+ACH-000250,0.5743984761,5.7860656,Kidney,60,TRUE,KMRC-20,KMRC20_KIDNEY,Renal Cell Carcinoma,Renal Clear Cell Carcinoma,,Unknown,Adherent,Primary
+ACH-000252,0.6927308845,0.1076169,Bowel,136,TRUE,LS1034,LS1034_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,54,Male,Adherent,Primary
+ACH-000255,0.3203602905,5.3375864,Esophagus/Stomach,39,TRUE,LMSU,LMSU_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,27,Female,Adherent,Metastatic
+ACH-000256,0.4994946837,1.4564539,Ovary/Fallopian Tube,104,TRUE,COV318,COV318_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,,Female,Adherent,Metastatic
+ACH-000257,0.2531490568,7.0514264,Lung,95,TRUE,COR-L279,CORL279_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,63,Male,Mixed,Metastatic
+ACH-000258,0.2020509209,0.071670696,Breast,80,TRUE,Du4475,DU4475_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,62,Female,Suspension,Metastatic
+ACH-000259,0.574393526,0.034660853,Peripheral Nervous System,40,TRUE,KELLY,KELLY_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,1,Female,Adherent,Primary
+ACH-000260,0.4925343286,0.0787041,Peripheral Nervous System,38,TRUE,SK-N-AS,SKNAS_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,6,Female,Adherent,Metastatic
+ACH-000261,0.4317155974,5.2174983,Lung,48,TRUE,RERF-LC-AI,RERFLCAI_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,,Male,Adherent,Metastatic
+ACH-000264,0.5829029387,0.025378969,Lung,79,TRUE,Calu-6,CALU6_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,61,Female,Adherent,Metastatic
+ACH-000265,0.5400274786,5.0080924,Pancreas,24,TRUE,KP-4,KP4_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,50,Male,Adherent,Metastatic
+ACH-000266,0.6084192215,0.4668787,Pancreas,55,TRUE,SNU-213,SNU213_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,65,Male,Adherent,Primary
+ACH-000268,0.7643512175,0.1956399,Biliary Tract,78,TRUE,SNU-245,SNU245_BILIARY_TRACT,Intraductal Papillary Neoplasm of the Bile Duct,Extrahepatic Cholangiocarcinoma,,Unknown,Adherent,Primary
+ACH-000269,0.2103056951,6.4909854,CNS/Brain,,TRUE,AM-38,AM38_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",36,Male,Adherent,Primary
+ACH-000270,0.9050026067,0.19699222,Pancreas,,TRUE,HPAC,HPAC_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,64,Female,Adherent,Primary
+ACH-000273,0.4280960333,5.335358,CNS/Brain,44,TRUE,SF539,SF539_CENTRAL_NERVOUS_SYSTEM,Diffuse Glioma,Gliosarcoma,34,Female,Adherent,Primary
+ACH-000274,0.9031292659,5.5570364,Skin,49,TRUE,Hs 852.T,HS852T_SKIN,Melanoma,Melanoma,53,Male,Adherent,Primary
+ACH-000276,0.5516409586,5.3636265,Breast,74,TRUE,HCC38,HCC38_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,50,Female,Adherent,Primary
+ACH-000277,0.7993349949,0.041385982,Breast,45,TRUE,HCC1419,HCC1419_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,42,Female,Adherent,Primary
+ACH-000278,0.3802082287,4.22509,Ovary/Fallopian Tube,64,TRUE,COV362,COV362_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,,Female,Adherent,Metastatic
+ACH-000279,0.2526660158,6.9654956,Bone,46,TRUE,EWS502,EWS502_BONE,Ewing Sarcoma,Ewing Sarcoma,,Unknown,Adherent,Primary
+ACH-000280,0.5219657077,1.6960918,Ovary/Fallopian Tube,48,TRUE,SNU-840,SNU840_OVARY,Ovarian Epithelial Tumor,"Brenner Tumor, Malignant",45,Female,Adherent,Primary
+ACH-000281,0.6190451179,0.13508433,Pancreas,72,TRUE,KP-2,KP2_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,65,Female,Adherent,Primary
+ACH-000283,0.4098315606,6.4331846,CNS/Brain,,TRUE,A1207,A1207_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",,Female,Adherent,Primary
+ACH-000288,0.579188079,4.323824,Breast,80,TRUE,BT-549,BT549_BREAST,Invasive Breast Carcinoma,"Breast Invasive Carcinoma, NOS",72,Female,Adherent,Primary
+ACH-000289,0.7088751968,0.14433227,CNS/Brain,,TRUE,SNU-466,SNU466_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",61,Male,Adherent,Primary
+ACH-000292,0.5243931802,0.20170286,Lung,51.31,TRUE,NCI-H841,NCIH841_LUNG,SMARCA4-deficient undifferentiated tumor,SMARCA4-deficient undifferentiated tumor,51,Male,Adherent,Metastatic
+ACH-000293,0.5056806577,0.09001737,Uterus,58,TRUE,KLE,KLE_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,68,Female,Adherent,Primary
+ACH-000294,0.2969351198,6.139658,Myeloid,30,TRUE,NB-4,NB4_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Promyelocytic Leukemia,23,Female,Suspension,Primary
+ACH-000295,0.6846009771,6.9523916,Myeloid,85,TRUE,EM-2,EM2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",5,Female,Suspension,""
+ACH-000296,0.7031012971,0.23541215,Bowel,75,TRUE,OUMS-23,OUMS23_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,37,Male,Adherent,Metastatic
+ACH-000301,0.4395800418,5.722603,Myeloid,,TRUE,LAMA-84,LAMA84_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",29,Female,Suspension,Primary
+ACH-000302,0.5324229127,1.0076907,Uterus,74,TRUE,SNU-1077,SNU1077_ENDOMETRIUM,Endometrial Carcinoma,Uterine Carcinosarcoma/Uterine Malignant Mixed Mullerian Tumor,60,Female,Adherent,Primary
+ACH-000305,0.5818017941,0.07816302,Esophagus/Stomach,45,TRUE,EC-GI-10,ECGI10_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,65,Male,Adherent,""
+ACH-000307,0.524280698,2.5197785,Pancreas,32,TRUE,PK-1,PK1_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,,Male,Adherent,Metastatic
+ACH-000308,0.5650172728,0.57184374,Ovary/Fallopian Tube,93,TRUE,EFO-21,EFO21_OVARY,Ovarian Epithelial Tumor,Serous Ovarian Cancer,56,Female,Adherent,Metastatic
+ACH-000309,0.4226832994,,Lung,,FALSE,SK-LU-1,SKLU1_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,60,Female,Adherent,Primary
+ACH-000311,0.4789889404,0.1938966,Lung,48,TRUE,NCI-H2122,NCIH2122_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,46,Female,Adherent,Metastatic
+ACH-000312,0.5134978051,6.0766554,Peripheral Nervous System,35,TRUE,SK-N-BE(2),SKNBE2_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,2,Male,Adherent,Metastatic
+ACH-000313,0.5455733648,4.4445543,Kidney,80,TRUE,KMRC-3,KMRC3_KIDNEY,Renal Cell Carcinoma,Renal Clear Cell Carcinoma,,Male,Adherent,Primary
+ACH-000314,0.2169828203,0.006619744,Lung,,TRUE,HCC-2108,HCC2108_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,59,Male,Adherent,Primary
+ACH-000316,0.5493915185,0.09944738,Liver,80,TRUE,SNU-886,SNU886_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,57,Male,Adherent,Primary
+ACH-000318,0.5524815744,2.6894557,Esophagus/Stomach,34,TRUE,TE-10,TE10_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,58,Male,Adherent,Primary
+ACH-000319,0.8345901813,4.2647767,Pleura,48,TRUE,MPP 89,MPP89_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Epithelioid Type",67,Male,Adherent,""
+ACH-000320,0.4921561903,2.5782602,Pancreas,30,TRUE,PSN1,PSN1_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,36,Male,Adherent,Primary
+ACH-000322,0.4605904243,0.11370983,Skin,49,TRUE,HT-144,HT144_SKIN,Melanoma,Melanoma,29,Male,Adherent,Metastatic
+ACH-000323,0.4211037986,5.8503494,CNS/Brain,54,TRUE,42-MG-BA,42MGBA_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",63,Male,Adherent,Primary
+ACH-000324,0.7687624629,5.6655946,Ovary/Fallopian Tube,45,TRUE,JHOC-5,JHOC5_OVARY,Ovarian Epithelial Tumor,Clear Cell Ovarian Cancer,47,Female,Adherent,Primary
+ACH-000326,0.3067905786,6.498736,Myeloid,50,TRUE,JURL-MK1,JURLMK1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",73,Male,Suspension,Primary
+ACH-000329,0.7749182834,0.28838336,CNS/Brain,72,TRUE,CCF-STTG1,CCFSTTG1_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant",68,Female,Adherent,Primary
+ACH-000330,0.4381700197,0.06276139,Breast,23,TRUE,EFM-19,EFM19_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,50,Female,Adherent,Metastatic
+ACH-000331,0.5272593694,7.0337424,Pleura,45,TRUE,IST-MES2,ISTMES2_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Epithelioid Type",71,Male,Adherent,""
+ACH-000332,0.6595728986,5.483448,Pancreas,45,TRUE,YAPC,YAPC_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,43,Male,Adherent,Metastatic
+ACH-000335,0.4716991759,6.195511,Pleura,44,TRUE,MSTO-211H,MSTO211H_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Biphasic Type",62,Male,Adherent,Metastatic
+ACH-000336,0.4426350326,4.347666,Myeloid,40,TRUE,OCI-AML3,OCIAML3_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,57,Male,Suspension,Primary
+ACH-000338,0.1952391521,5.167743,Lymphoid,30,TRUE,SR-786,SR786_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature T and NK Neoplasms,Anaplastic Large-Cell Lymphoma ALK Positive,11,Male,Suspension,Primary
+ACH-000341,0.7038903439,0.09112027,Peripheral Nervous System,70,TRUE,SK-N-FI,SKNFI_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,11,Male,Adherent,Metastatic
+ACH-000343,0.5079482248,0.17864454,Lung,67,TRUE,NCI-H522,NCIH522_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,58,Male,Adherent,Primary
+ACH-000344,0.9023438672,0.11172978,Esophagus/Stomach,85,TRUE,SNU-668,SNU668_STOMACH,Esophagogastric Adenocarcinoma,Diffuse Type Stomach Adenocarcinoma,63,Male,Adherent,Metastatic
+ACH-000346,0.2987648242,5.129316,Lymphoid,60,TRUE,JVM-3,JVM3_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,B-Cell Prolymphocytic Leukemia,73,Male,Suspension,""
+ACH-000347,0.8277098346,0.14914228,Pancreas,,TRUE,QGP-1,QGP1_PANCREAS,Pancreatic Neuroendocrine Tumor,Pancreatic Neuroendocrine Tumor,61,Male,Adherent,Primary
+ACH-000348,0.3440656587,4.849589,Skin,60,TRUE,RPMI-7951,RPMI7951_SKIN,Melanoma,Melanoma,18,Female,Adherent,Metastatic
+ACH-000350,0.5562734061,0.058597732,Bowel,96,TRUE,COLO-678,COLO678_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,69,Male,Adherent,Metastatic
+ACH-000351,0.8345729278,3.516696,Esophagus/Stomach,,TRUE,MKN1,MKN1_STOMACH,Esophagogastric Adenocarcinoma,Adenosquamous Carcinoma of the Stomach,72,Male,Adherent,Metastatic
+ACH-000352,0.6972267435,0.035818134,Breast,104,TRUE,HCC1428,HCC1428_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,49,Female,Adherent,Metastatic
+ACH-000353,0.4824769267,4.9869523,Esophagus/Stomach,,TRUE,TE-15,TE15_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,58,Female,Adherent,Primary
+ACH-000355,0.3635472891,0.21130756,Lung,50,TRUE,NCI-H82,NCIH82_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,41,Male,Mixed,Metastatic
+ACH-000356,0.4061181554,3.9516811,Esophagus/Stomach,29,TRUE,MKN-45,MKN45_STOMACH,Esophagogastric Adenocarcinoma,Diffuse Type Stomach Adenocarcinoma,62,Female,Adherent,Metastatic
+ACH-000357,0.3313306577,4.7763095,Lymphoid,,TRUE,JeKo-1,JEKO1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Mantle Cell Lymphoma,78,Female,Suspension,""
+ACH-000359,0.6532472602,5.0653353,Bone,117,TRUE,MG-63,MG63_BONE,Osteosarcoma,Osteosarcoma,14,Male,Adherent,Primary
+ACH-000360,0.419485803,0.1535667,Bowel,,TRUE,NCI-H508,NCIH508_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,55,Male,Mixed,Metastatic
+ACH-000361,0.4688750096,0.13368188,Liver,128,TRUE,SK-HEP-1,SKHEP1_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,52,Male,Adherent,Metastatic
+ACH-000362,0.1286083797,5.2354054,Myeloid,30,TRUE,MOLM-13,MOLM13_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,20,Male,Suspension,Primary
+ACH-000363,0.7354267537,4.6106057,Lymphoid,85,TRUE,SK-MM-2,SKMM2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,54,Male,Suspension,Primary
+ACH-000364,0.5276184549,0.100792006,Bone,46,TRUE,U-2 OS,U2OS_BONE,Osteosarcoma,Osteosarcoma,15,Female,Adherent,Primary
+ACH-000366,0.29411136,0.15155102,Peripheral Nervous System,43,TRUE,SK-N-DZ,SKNDZ_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,2,Female,Adherent,Metastatic
+ACH-000367,0.672616231,4.661094,Pleura,,TRUE,NCI-H226,NCIH226_LUNG,Pleural Mesothelioma,"Pleural Mesothelioma, Epithelioid Type",,Male,Adherent,Metastatic
+ACH-000368,0.763216442,0.058870606,CNS/Brain,48,TRUE,SNU-1105,SNU1105_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",61,Male,Adherent,Primary
+ACH-000369,0.675961277,4.827438,Myeloid,,TRUE,MOLM-16,MOLM16_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,77,Female,Suspension,Primary
+ACH-000371,0.3586449403,2.55741,Lymphoid,70,TRUE,RL,RL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",52,Male,Suspension,Metastatic
+ACH-000372,0.1440430977,7.2541404,Lymphoid,,TRUE,P12-ICHIKAWA,P12ICHIKAWA_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,7,Male,Suspension,Primary
+ACH-000373,0.2878137693,5.069277,Myeloid,34.29,TRUE,SKM-1,SKM1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,76,Male,Suspension,Primary
+ACH-000374,0.6645457233,3.2495909,Breast,64,TRUE,HCC1143,HCC1143_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,52,Female,Adherent,Primary
+ACH-000375,0.4753490781,0.11986742,Kidney,37,TRUE,G-402,G402_SOFT_TISSUE,Rhabdoid Cancer,Rhabdoid Cancer,0,Female,Adherent,Primary
+ACH-000376,0.6435588509,6.031772,CNS/Brain,48,TRUE,SF-295,SF295_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",67,Female,Adherent,Primary
+ACH-000378,0.3912477979,0.6822865,Lung,56,TRUE,NCI-H647,NCIH647_LUNG,Non-Small Cell Lung Cancer,Lung Adenosquamous Carcinoma,56,Male,Adherent,Metastatic
+ACH-000380,0.6056431255,2.325657,Lymphoid,,TRUE,KMS-12-BM,KMS12BM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,64,Female,Suspension,Primary
+ACH-000381,0.4264044296,0.24050362,Bowel,60,TRUE,T84,T84_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,72,Male,Adherent,Metastatic
+ACH-000383,0.5035293045,3.543669,Esophagus/Stomach,42,TRUE,OE33,OE33_OESOPHAGUS,Esophagogastric Adenocarcinoma,Esophageal Adenocarcinoma,73,Female,Adherent,Primary
+ACH-000384,0.8805411455,2.5421638,Bladder/Urinary Tract,,TRUE,SW 780,SW780_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,80,Female,Adherent,Primary
+ACH-000387,0.3125022318,2.1031451,Myeloid,50,TRUE,TF-1,TF1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,"AML, NOS",35,Male,Suspension,""
+ACH-000388,0.1550161627,3.2754376,Lymphoid,,TRUE,NU-DHL-1,NUDHL1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",73,Male,Suspension,Metastatic
+ACH-000389,0.5493082093,5.3843536,CNS/Brain,50,TRUE,H4,H4_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant",37,Male,Adherent,Primary
+ACH-000390,0.6878215027,3.0711157,Lung,64,TRUE,LUDLU-1,LUDLU1_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,72,Male,Adherent,Primary
+ACH-000391,0.3525669267,5.7505074,Bone,27,TRUE,MHH-ES-1,MHHES1_BONE,Ewing Sarcoma,Ewing Sarcoma,12,Male,Adherent,Metastatic
+ACH-000393,0.5948320097,5.2077446,Liver,72,TRUE,HLF,HLF_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,68,Male,Adherent,Primary
+ACH-000395,0.8082498304,2.7437217,Lung,31,TRUE,NCI-H520,NCIH520_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,,Male,Adherent,Primary
+ACH-000396,0.4398552698,4.8456354,Bladder/Urinary Tract,100,TRUE,J82,J82_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,58,Male,Adherent,Primary
+ACH-000397,0.5452537406,0.09548969,Uterus,69,TRUE,TEN,TEN_ENDOMETRIUM,Endometrial Carcinoma,Uterine Clear Cell Carcinoma,74,Female,Adherent,Primary
+ACH-000398,0.2045841684,3.1806476,Lymphoid,53,TRUE,RI-1,RI1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Activated B-cell Type,57,Female,Suspension,""
+ACH-000399,0.6519524189,2.1679456,Lung,,TRUE,NCI-H2196,NCIH2196_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,67,Male,Adherent,Metastatic
+ACH-000401,0.4881289326,5.289119,Skin,64,TRUE,COLO-800,COLO800_SKIN,Melanoma,Cutaneous Melanoma,14,Male,Adherent,Metastatic
+ACH-000403,0.7470347391,0.18451898,Bowel,91,TRUE,NCI-H747,NCIH747_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,69,Male,Adherent,Metastatic
+ACH-000404,0.8226299733,3.449255,Skin,47.815,TRUE,K029AX,K029AX_SKIN,Melanoma,Cutaneous Melanoma,,Unknown,Adherent,Primary
+ACH-000406,0.5542615979,5.718781,Myeloid,47,TRUE,U-937,U937_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,37,Male,Suspension,Metastatic
+ACH-000407,0.3577887975,5.3261776,Uterus,40,TRUE,SNU-685,SNU685_ENDOMETRIUM,Endometrial Carcinoma,Uterine Carcinosarcoma/Uterine Malignant Mixed Mullerian Tumor,70,Female,Adherent,Primary
+ACH-000408,0.8523255,4.923786,Esophagus/Stomach,36,TRUE,TE-5,TE5_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,73,Female,Adherent,""
+ACH-000410,0.3467647245,4.9866114,Bone,125,TRUE,Saos-2,SAOS2_BONE,Osteosarcoma,Osteosarcoma,11,Female,Adherent,Primary
+ACH-000411,0.5914494444,0.39038596,Kidney,51,TRUE,769-P,769P_KIDNEY,Renal Cell Carcinoma,Renal Clear Cell Carcinoma,63,Female,Adherent,Primary
+ACH-000414,0.5806611887,3.122999,Lung,60,TRUE,NCI-H1944,NCIH1944_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,62,Female,Adherent,Metastatic
+ACH-000415,0.491694383,1.4888389,Head and Neck,36,TRUE,BICR 6,BICR6_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Hypopharynx Squamous Cell Carcinoma,,Male,Adherent,Primary
+ACH-000416,0.4966083163,0.13223727,Lung,58,TRUE,NCI-H838,NCIH838_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,59,Male,Adherent,Metastatic
+ACH-000417,0.6467868949,0.8244925,Pancreas,60,TRUE,Panc 08.13,PANC0813_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,85,Male,Adherent,Primary
+ACH-000418,0.9238257114,0.8464596,Bone,,TRUE,SW 1353,SW1353_BONE,Chondrosarcoma,Chondrosarcoma,72,Female,Adherent,Primary
+ACH-000419,0.3016015057,1.6813864,Lymphoid,,TRUE,KMS-28BM,KMS28BM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,77,Female,Suspension,Primary
+ACH-000420,0.7005554645,0.2135613,Liver,72,TRUE,SNU-449,SNU449_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,52,Male,Adherent,Primary
+ACH-000421,0.5877933209,0.72377783,Bowel,58,TRUE,SW837,SW837_LARGE_INTESTINE,Colorectal Adenocarcinoma,Rectal Adenocarcinoma,53,Male,Adherent,Primary
+ACH-000423,0.813914992,0.18438694,Skin,,TRUE,SK-MEL-3,SKMEL3_SKIN,Melanoma,Cutaneous Melanoma,42,Female,Adherent,Metastatic
+ACH-000424,0.1003250156,6.6642127,Bone,26,TRUE,TC-71,TC71_BONE,Ewing Sarcoma,Ewing Sarcoma,22,Male,Adherent,Primary
+ACH-000425,0.4550021517,3.794842,Skin,64,TRUE,UACC-62,UACC62_SKIN,Melanoma,Melanoma,,Unknown,Adherent,Primary
+ACH-000427,0.7512550734,5.383459,Esophagus/Stomach,,TRUE,NCI-N87,NCIN87_STOMACH,Esophagogastric Adenocarcinoma,Tubular Stomach Adenocarcinoma,,Male,Adherent,Metastatic
+ACH-000428,0.5325094656,3.5953963,Kidney,,TRUE,UO-31,UO31_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,,Female,Adherent,Primary
+ACH-000429,0.717321798,5.201473,Kidney,,TRUE,A-704,A704_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,78,Male,Adherent,Primary
+ACH-000430,0.1667405932,6.0765014,Ovary/Fallopian Tube,,TRUE,TYK-nu,TYKNU_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,38,Female,Adherent,Primary
+ACH-000431,0.388322639,6.1960936,Lung,75,TRUE,NCI-H1694,NCIH1694_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,61,Male,Suspension,Metastatic
+ACH-000432,0.4760180046,6.2503157,Lymphoid,,TRUE,BV-173,BV173_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,45,Male,Suspension,Primary
+ACH-000433,0.5678921554,3.8998234,Kidney,36,TRUE,Caki-1,CAKI1_KIDNEY,Renal Cell Carcinoma,Renal Clear Cell Carcinoma,49,Male,Adherent,Metastatic
+ACH-000434,0.513212647,2.8673391,Lung,74,TRUE,NCI-H1915,NCIH1915_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,61,Female,Adherent,Metastatic
+ACH-000435,0.2594096838,0.2741555,Uterus,83,TRUE,EFE-184,EFE184_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,69,Female,Adherent,Metastatic
+ACH-000437,0.5438674216,0.95553523,CNS/Brain,30,TRUE,SW 1088,SW1088_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant",72,Male,Adherent,Primary
+ACH-000441,0.7001852856,0.24863684,Skin,125,TRUE,SH-4,SH4_SKIN,Melanoma,Melanoma,60,Female,Adherent,Metastatic
+ACH-000444,0.4951065335,5.3461165,Lung,35,TRUE,LU99,LU99_LUNG,Non-Small Cell Lung Cancer,Giant Cell Carcinoma of the Lung,63,Male,Adherent,Metastatic
+ACH-000445,0.4866090946,4.758607,CNS/Brain,66,TRUE,KNS-60,KNS60_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",55,Male,Adherent,Primary
+ACH-000447,0.547269808,5.45412,Lung,,TRUE,NCI-H2228,NCIH2228_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Female,Adherent,Primary
+ACH-000449,0.5214002035,0.089862846,Uterus,,TRUE,MES-SA,MESSA_SOFT_TISSUE,Uterine Sarcoma/Mesenchymal,Uterine Sarcoma/Mesenchymal,56,Female,Adherent,Primary
+ACH-000450,0.6424941903,1.3702759,Skin,62,TRUE,MEL-HO,MELHO_SKIN,Melanoma,Melanoma,,Female,Adherent,Primary
+ACH-000452,0.5926853622,1.7808098,Esophagus/Stomach,58,TRUE,TE-8,TE8_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,63,Male,Adherent,""
+ACH-000453,0.3527372719,5.2215486,Lymphoid,,TRUE,MOLP-2,MOLP2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,55,Male,Suspension,Primary
+ACH-000454,0.5215178415,2.3470533,Lung,37,TRUE,HCC-95,HCC95_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,65,Male,Adherent,Metastatic
+ACH-000456,0.5723361477,3.9359877,Thyroid,35,TRUE,B-CPAP,BCPAP_THYROID,Poorly Differentiated Thyroid Cancer,Poorly Differentiated Thyroid Cancer,76,Female,Adherent,Primary
+ACH-000457,0.6545757015,4.310413,Kidney,,TRUE,CAL-54,CAL54_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,75,Male,Adherent,Metastatic
+ACH-000458,0.4962647042,3.7473123,Skin,49,TRUE,CJM,CJM_SKIN,Melanoma,Melanoma,,Male,Adherent,Metastatic
+ACH-000461,0.5256992559,3.8749542,Biliary Tract,55,TRUE,SNU-1196,SNU1196_BILIARY_TRACT,Intraductal Papillary Neoplasm of the Bile Duct,Extrahepatic Cholangiocarcinoma,,Unknown,Adherent,Primary
+ACH-000463,0.604443934,4.2457237,Lung,42,TRUE,NCI-H460,NCIH460_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,,Male,Adherent,Metastatic
+ACH-000464,0.5159555622,2.2483406,CNS/Brain,27,TRUE,CAS-1,CAS1_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",63,Male,Adherent,Primary
+ACH-000466,0.6572971123,0.48104262,Esophagus/Stomach,27,TRUE,SNU-216,SNU216_STOMACH,Esophagogastric Adenocarcinoma,Tubular Stomach Adenocarcinoma,46,Female,Adherent,Metastatic
+ACH-000467,0.4964961014,0.08265491,Bowel,129,TRUE,HCC-56,HCC56_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,,Unknown,Adherent,Primary
+ACH-000468,0.6614973219,0.8458296,Pancreas,72,TRUE,PK-45H,PK45H_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,,Unknown,Adherent,Primary
+ACH-000469,0.7597319904,1.0161183,CNS/Brain,62,TRUE,YH-13,YH13_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",40,Male,Adherent,Primary
+ACH-000470,0.4688997266,0.61803377,Bowel,72,TRUE,SW1463,SW1463_LARGE_INTESTINE,Colorectal Adenocarcinoma,Rectal Adenocarcinoma,66,Female,Adherent,Primary
+ACH-000471,0.6150926734,5.7576632,Liver,46,TRUE,Li-7,LI7_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,45,Male,Adherent,Primary
+ACH-000472,0.4892593234,3.9038675,Head and Neck,40,TRUE,HSC-2,HSC2_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,69,Male,Adherent,Metastatic
+ACH-000473,0.5692896888,0.1727704,Bladder/Urinary Tract,53,TRUE,RT-112,RT112_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,,Female,Adherent,Primary
+ACH-000475,0.2679413254,5.525887,Liver,49,TRUE,huH-1,HUH1_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,53,Male,Adherent,Primary
+ACH-000476,0.63089047,4.317398,Liver,76,TRUE,JHH-4,JHH4_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,51,Male,Adherent,Primary
+ACH-000477,0.9749038036,0.17884336,Skin,72,TRUE,Malme-3M,MALME3M_SKIN,Melanoma,Melanoma,43,Male,Adherent,Metastatic
+ACH-000479,0.6662446925,5.913988,CNS/Brain,103,TRUE,KNS-81,KNS81_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",65,Male,Adherent,Primary
+ACH-000480,0.797479786,0.22387475,Liver,44,TRUE,HuH-7,HUH7_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,57,Male,Adherent,Primary
+ACH-000481,0.5824939196,4.156898,Lung,48,TRUE,NCI-H2170,NCIH2170_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,,Male,Adherent,Primary
+ACH-000482,0.6894511136,2.213198,Lung,,TRUE,RERF-LC-KJ,RERFLCKJ_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,78,Male,Adherent,Primary
+ACH-000483,0.5879350767,0.22300853,Liver,68,TRUE,SNU-182,SNU182_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,24,Male,Adherent,Primary
+ACH-000484,0.4962408863,1.2162873,Kidney,134,TRUE,VMRC-RCW,VMRCRCW_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,,Male,Adherent,Primary
+ACH-000485,0.5548870609,0.90359366,Esophagus/Stomach,40,TRUE,GSU,GSU_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,37,Male,Mixed,Metastatic
+ACH-000486,0.4250588887,3.1922731,Bladder/Urinary Tract,30,TRUE,KU-19-19,KU1919_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,76,Female,Adherent,Primary
+ACH-000488,0.5037591034,0.72022593,Esophagus/Stomach,30,TRUE,TE-11,TE11_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,58,Male,Adherent,Primary
+ACH-000489,0.891431907,0.5825599,Bowel,,TRUE,SW1116,SW1116_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,73,Male,Adherent,Primary
+ACH-000493,0.490562908,4.0491343,Liver,39,TRUE,SNU-423,SNU423_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,40,Male,Adherent,Primary
+ACH-000495,0.8501470303,5.327242,Kidney,52,TRUE,TUHR4TKB,TUHR4TKB_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,60,Male,Adherent,Primary
+ACH-000496,0.5325366474,1.7634965,Lung,40,TRUE,NCI-H1792,NCIH1792_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,50,Male,Adherent,Metastatic
+ACH-000499,0.2425514388,6.79831,Bone,30,TRUE,EW8,EW8_BONE,Ewing Sarcoma,Ewing Sarcoma,,Male,Adherent,Primary
+ACH-000500,0.5212583367,5.8011403,Head and Neck,80,TRUE,SNU-46,SNU46_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Larynx Squamous Cell Carcinoma,65,Male,Adherent,""
+ACH-000502,0.4682717124,0.15571168,Pancreas,42,TRUE,TCC-PAN2,TCCPAN2_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,47,Female,Adherent,Metastatic
+ACH-000503,0.6325177593,0.120878756,Head and Neck,40,TRUE,BICR 16,BICR16_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,,Male,Adherent,Primary
+ACH-000504,0.6650004898,5.1623387,CNS/Brain,75,TRUE,SNB75,SNB75_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",75,Female,Adherent,Primary
+ACH-000505,0.459675763,2.3364778,Soft Tissue,65,TRUE,RKN,RKN_SOFT_TISSUE,Leiomyosarcoma,Leiomyosarcoma,45,Female,Adherent,Primary
+ACH-000507,0.4302726246,0.086434595,Esophagus/Stomach,39,TRUE,KE-39,KE39_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,77,Male,Adherent,Metastatic
+ACH-000508,0.8622717541,2.3411973,Lung,,TRUE,COR-L88,CORL88_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,55,Male,Mixed,Metastatic
+ACH-000509,0.6188178585,7.0189123,Lymphoid,,TRUE,HuT 78,HUT78_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature T and NK Neoplasms,Sezary Syndrome,53,Male,Suspension,""
+ACH-000510,0.6416380123,0.49234957,Lung,38,TRUE,NCI-H1299,NCIH1299_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,43,Male,Adherent,Metastatic
+ACH-000514,0.1985887482,5.793261,Lung,106,TRUE,NCI-H1092,NCIH1092_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,67,Male,Suspension,Metastatic
+ACH-000515,0.8228261907,1.8326308,Lung,80,TRUE,HCC-33,HCC33_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,52,Male,Suspension,Metastatic
+ACH-000516,0.6478890143,4.927086,Bone,81,TRUE,CAL-78,CAL78_BONE,Chondrosarcoma,Dedifferentiated Chondrosarcoma,76,Male,Adherent,""
+ACH-000517,0.7223832997,4.0185275,Pancreas,64,TRUE,SNU-410,SNU410_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,53,Male,Adherent,Metastatic
+ACH-000518,0.2414148003,5.187728,Head and Neck,30,TRUE,CAL-33,CAL33_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,69,Male,Adherent,Primary
+ACH-000521,0.5284973639,0.15746546,Lung,65,TRUE,NCI-H2030,NCIH2030_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Male,Adherent,Metastatic
+ACH-000524,0.6849343758,0.20481056,Ovary/Fallopian Tube,45,TRUE,KURAMOCHI,KURAMOCHI_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,,Female,Adherent,Metastatic
+ACH-000525,0.5352844117,0.42945528,Lung,90,TRUE,NCI-H2171,NCIH2171_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,50,Male,Suspension,Metastatic
+ACH-000527,0.6253621006,0.44426525,Ovary/Fallopian Tube,59.52,TRUE,OVISE,OVISE_OVARY,Ovarian Epithelial Tumor,Clear Cell Ovarian Cancer,40,Female,Adherent,Metastatic
+ACH-000528,0.5750086599,5.694379,Lung,128,TRUE,ABC-1,ABC1_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,47,Male,Adherent,Metastatic
+ACH-000532,0.5685257372,0,Bowel,42,TRUE,SNU-61,SNU61_LARGE_INTESTINE,Colorectal Adenocarcinoma,Rectal Adenocarcinoma,48,Male,Adherent,Metastatic
+ACH-000533,0.9577331219,0.20326507,Kidney,42,TRUE,NCI-H2004 RT,NCIH2004RT_SOFT_TISSUE,Rhabdoid Cancer,Rhabdoid Cancer,,Male,Adherent,""
+ACH-000534,0.1788205985,,Lymphoid,,FALSE,WSU-DLCL2,WSUDLCL2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",41,Male,Suspension,Metastatic
+ACH-000535,0.9355505272,2.7793605,Pancreas,48,TRUE,BxPC-3,BXPC3_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,61,Female,Adherent,Primary
+ACH-000537,0.8781305253,0.13784711,Liver,35,TRUE,SNU-761,SNU761_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,49,Male,Adherent,Primary
+ACH-000541,0.6350972766,5.9501953,Lymphoid,32,TRUE,KMS-34,KMS34_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,60,Female,Suspension,Primary
+ACH-000542,0.7399445578,4.9200644,Ovary/Fallopian Tube,82,TRUE,Hey-A8,HEYA8_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,,Female,Adherent,Metastatic
+ACH-000543,0.4994611358,0.5935555,CNS/Brain,,TRUE,SNU-489,SNU489_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",54,Male,Adherent,Primary
+ACH-000544,0.5091694742,1.1942762,Esophagus/Stomach,65,TRUE,OE21,OE21_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,74,Male,Adherent,Primary
+ACH-000545,0.4366118236,1.5215986,Bladder/Urinary Tract,43,TRUE,VM-CUB1,VMCUB1_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,,Male,Adherent,Primary
+ACH-000547,0.7072759189,0.033801444,Bladder/Urinary Tract,53,TRUE,HT-1197,HT1197_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,44,Male,Adherent,Primary
+ACH-000548,0.333837792,4.5277524,Head and Neck,62,TRUE,BHY,BHY_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,52,Male,Adherent,Primary
+ACH-000549,0.8260852702,2.920259,Head and Neck,46,TRUE,SNU-1076,SNU1076_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Larynx Squamous Cell Carcinoma,60,Male,Adherent,""
+ACH-000550,0.5415172776,5.3321424,Skin,34,TRUE,IGR-39,IGR39_SKIN,Melanoma,Melanoma,26,Male,Adherent,Primary
+ACH-000551,0.2732245957,0.06893353,Myeloid,47,TRUE,K-562,K562_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",53,Female,Suspension,Metastatic
+ACH-000552,0.6061375196,0.05027879,Bowel,30,TRUE,HT-29,HT29_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,44,Female,Adherent,Primary
+ACH-000553,0.4350877514,0.36551338,Lung,,TRUE,Sq-1,SQ1_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,,Male,Adherent,Primary
+ACH-000555,0.6407314914,0.17726724,Kidney,,TRUE,A-498,A498_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,52,Female,Adherent,Primary
+ACH-000558,0.883088204,5.1849785,CNS/Brain,,TRUE,A-172,A172_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",53,Male,Adherent,Primary
+ACH-000560,0.7539590002,0.103637286,Esophagus/Stomach,,TRUE,ECC10,ECC10_STOMACH,Esophagogastric Adenocarcinoma,Small Cell Carcinoma of the Stomach,73,Male,Mixed,Metastatic
+ACH-000561,0.4715817249,0.22047731,Esophagus/Stomach,,TRUE,T.T,TT_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,67,Male,Adherent,Metastatic
+ACH-000562,0.4256893879,5.1413307,Lung,,TRUE,HCC-78,HCC78_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,65,Male,Adherent,Metastatic
+ACH-000563,0.458583514,5.478645,Lung,81,TRUE,EBC-1,EBC1_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,69,Male,Adherent,Metastatic
+ACH-000564,0.8549537888,4.630726,Lymphoid,,TRUE,KHM-1B,KHM1B_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,53,Male,Suspension,Primary
+ACH-000565,0.394253988,0.0469436,Bowel,,TRUE,RCM-1,RCM1_LARGE_INTESTINE,Colorectal Adenocarcinoma,Rectal Adenocarcinoma,73,Female,Adherent,Primary
+ACH-000566,0.6013889021,0.58251846,Bladder/Urinary Tract,,TRUE,SW-1710,SW1710_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,84,Female,Adherent,Primary
+ACH-000569,0.5627188943,5.9466395,Pleura,120,TRUE,IST-MES1,ISTMES1_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Epithelioid Type",70,Female,Adherent,Primary
+ACH-000570,0.5387978424,0.12358542,CNS/Brain,43,TRUE,YKG1,YKG1_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",53,Female,Adherent,Primary
+ACH-000571,0.6181421106,0.075161554,CNS/Brain,96,TRUE,T98G,T98G_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",61,Male,Adherent,Primary
+ACH-000572,0.8204422327,0.079653226,Skin,,TRUE,G-361,G361_SKIN,Melanoma,Melanoma,31,Male,Adherent,Primary
+ACH-000573,0.6076235862,5.060268,Breast,70,TRUE,MDA-MB-436,MDAMB436_BREAST,Invasive Breast Carcinoma,"Breast Invasive Carcinoma, NOS",43,Female,Mixed,Metastatic
+ACH-000576,0.3109140023,4.8316846,Lymphoid,163,TRUE,KMS-27,KMS27_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,52,Male,Suspension,Primary
+ACH-000579,0.7196819591,4.13879,Skin,77,TRUE,UACC-257,UACC257_SKIN,Melanoma,Melanoma,,Unknown,Adherent,Primary
+ACH-000580,0.3141537611,5.079199,Skin,120,TRUE,C32,C32_SKIN,Melanoma,Melanoma,53,Male,Adherent,Primary
+ACH-000582,0.5116026445,0.15861882,Skin,,TRUE,COLO 741,COLO741_SKIN,Melanoma,Melanoma,69,Female,Adherent,Metastatic
+ACH-000583,0.3094450847,4.0029187,Lymphoid,42.705,TRUE,MC116,MC116_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Non-Hodgkin Lymphoma,Mature B-Cell Neoplasms,,Male,Suspension,""
+ACH-000586,0.7153401987,6.7125545,Lung,,TRUE,NCI-H1876,NCIH1876_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,59,Male,Adherent,Metastatic
+ACH-000587,0.5806483888,0.26387453,Lung,58,TRUE,NCI-H1975,NCIH1975_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Female,Adherent,Primary
+ACH-000589,0.4971944259,0.19382598,Lung,44,TRUE,NCI-H1437,NCIH1437_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,60,Male,Adherent,Metastatic
+ACH-000592,0.6204168458,2.629485,CNS/Brain,53,TRUE,TM-31,TM31_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant",42,Female,Adherent,Primary
+ACH-000593,0.8377785649,0.38714194,Bladder/Urinary Tract,79,TRUE,BC-3C,BC3C_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,82,Female,Adherent,Primary
+ACH-000595,0.706147127,0.9183549,CNS/Brain,30,TRUE,LN-229,LN229_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",60,Female,Adherent,Primary
+ACH-000597,0.2609265707,6.033196,Soft Tissue,45,TRUE,TTC-709,TTC709_SOFT_TISSUE,Rhabdoid Cancer,Extrarenal Rhabdoid Cancer,0,Male,Adherent,""
+ACH-000598,0.6352487146,0.58634585,Lymphoid,,TRUE,KMS-21BM,KMS21BM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,62,Male,Suspension,Primary
+ACH-000599,0.5963824932,0.0051139356,Pancreas,48,TRUE,PA-TU-8902,PATU8902_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,44,Female,Adherent,Primary
+ACH-000601,0.4744546492,0.19340463,Pancreas,36,TRUE,MIA PaCa-2,MIAPACA2_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,65,Male,Adherent,Primary
+ACH-000603,0.7643291476,0.20466535,Lung,,TRUE,BEN,BEN_LUNG,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,71,Male,Adherent,Metastatic
+ACH-000604,0.3454782822,5.085348,Myeloid,165,TRUE,KYO-1,KYO1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",22,Male,Suspension,Primary
+ACH-000605,0.5508632098,0.44001028,Esophagus/Stomach,42,TRUE,TE-6,TE6_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,71,Male,Adherent,""
+ACH-000607,0.5555502674,5.8225517,Kidney,50,TRUE,KYM-1,KYM1_SOFT_TISSUE,Rhabdoid Cancer,Rhabdoid Cancer,0,Male,Suspension,Primary
+ACH-000608,0.6981373974,0.48824248,Ovary/Fallopian Tube,90,TRUE,COV644,COV644_OVARY,Ovarian Epithelial Tumor,Mucinous Ovarian Cancer,,Female,Adherent,Primary
+ACH-000609,0.4864338062,4.4924555,CNS/Brain,87,TRUE,SF126,SF126_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",50,Female,Adherent,Primary
+ACH-000613,0.4707081096,4.905086,Bone,,TRUE,HOS,HOS_BONE,Osteosarcoma,Osteosarcoma,13,Female,Adherent,Primary
+ACH-000614,0.6766312545,0.06118725,Skin,40,TRUE,RVH-421,RVH421_SKIN,Melanoma,Melanoma,28,Male,Adherent,Metastatic
+ACH-000615,0.5106029409,2.0867803,Skin,,TRUE,SK-MEL-28,SKMEL28_SKIN,Melanoma,Cutaneous Melanoma,51,Male,Adherent,Primary
+ACH-000618,0.7577263375,1.8291229,Head and Neck,35,TRUE,SNU-1041,SNU1041_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Hypopharynx Squamous Cell Carcinoma,58,Male,Adherent,""
+ACH-000619,0.4347620744,4.4119415,Head and Neck,61,TRUE,PE/CA-PJ15,PECAPJ15_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,45,Male,Adherent,Primary
+ACH-000620,0.6719517869,0.29035363,Liver,77,TRUE,JHH-1,JHH1_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,50,Male,Adherent,Primary
+ACH-000622,0.7860595175,5.1960325,CNS/Brain,120,TRUE,KNS-42,KNS42_CENTRAL_NERVOUS_SYSTEM,Pediatric-Type Diffuse High-Grade Glioma,"Diffuse Hemispheric Glioma, H3 G34-Mutant",16,Male,Adherent,Primary
+ACH-000623,0.5883628878,4.5680323,CNS/Brain,93,TRUE,SNU-201,SNU201_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",58,Male,Adherent,Primary
+ACH-000624,0.4489084378,3.8833666,Breast,38,TRUE,HCC1806,HCC1806_BREAST,Breast Ductal Carcinoma In Situ,Breast Ductal Carcinoma In Situ,60,Female,Adherent,Primary
+ACH-000625,0.6973167572,0.03662008,Liver,,TRUE,Hep 3B2.1-7,HEP3B217_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,8,Male,Mixed,Primary
+ACH-000626,0.6829339677,2.1872482,Lymphoid,,TRUE,U266B1,U266B1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,53,Male,Suspension,""
+ACH-000627,0.4588412875,3.7440426,Lung,36,TRUE,LCLC-103H,LCLC103H_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,61,Male,Adherent,Metastatic
+ACH-000628,0.6497347727,2.277854,Lung,,TRUE,NCI-H596,NCIH596_LUNG,Non-Small Cell Lung Cancer,Lung Adenosquamous Carcinoma,73,Male,Adherent,Primary
+ACH-000630,0.767865477,2.4103954,Head and Neck,48,TRUE,YD-8,YD8_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,46,Female,Adherent,""
+ACH-000631,0.5805552516,0.21214223,CNS/Brain,78,TRUE,KS-1,KS1_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",45,Female,Adherent,Primary
+ACH-000632,0.4597575405,4.9188347,Skin,40,TRUE,Hs 944.T,HS944T_SKIN,Melanoma,Cutaneous Melanoma,51,Male,Adherent,Metastatic
+ACH-000635,0.6049437625,0.22006369,Ovary/Fallopian Tube,,TRUE,SNU-119,SNU119_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,50,Female,Adherent,Metastatic
+ACH-000636,0.1078117066,5.842705,Lymphoid,,TRUE,RPMI-8402,RPMI8402_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,16,Female,Suspension,Primary
+ACH-000637,0.6333926097,0.026317073,Esophagus/Stomach,52,TRUE,KYSE-520,KYSE520_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,58,Female,Adherent,Primary
+ACH-000638,0.5406118478,5.331956,Lung,48,TRUE,NCI-H441,NCIH441_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,33,Male,Adherent,Metastatic
+ACH-000639,0.4204177565,0.7709888,Lung,90,TRUE,NCI-H211,NCIH211_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,50,Female,Mixed,Metastatic
+ACH-000643,0.735636614,0.67310774,Breast,,TRUE,HDQ-P1,HDQP1_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,50,Female,Adherent,Primary
+ACH-000645,0.6907172068,3.7544065,Pleura,72,TRUE,JL-1,JL1_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Epithelioid Type",54,Male,Adherent,Primary
+ACH-000647,0.6946753228,0.15172246,Esophagus/Stomach,54,TRUE,TE-1,TE1_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,58,Male,Adherent,Primary
+ACH-000648,0.8090864279,3.3922982,Pleura,50,TRUE,NCI-H28,NCIH28_PLEURA,Pleural Mesothelioma,"Pleural Mesothelioma, Epithelioid Type",48,Male,Adherent,Metastatic
+ACH-000649,0.5931512346,5.844388,Kidney,40,TRUE,786-O,786O_KIDNEY,Renal Cell Carcinoma,Renal Clear Cell Carcinoma,58,Male,Adherent,Primary
+ACH-000650,0.6137896437,5.366693,Skin,,TRUE,IGR-37,IGR37_SKIN,Melanoma,Melanoma,26,Male,Adherent,Metastatic
+ACH-000651,0.4443943418,0.08286742,Bowel,45,TRUE,SW 620,SW620_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,51,Male,Mixed,Metastatic
+ACH-000652,0.715885672,5.836954,Pancreas,60,TRUE,SUIT-2,SUIT2_PANCREAS,Pancreatic Adenocarcinoma,Pancreatic Adenocarcinoma,73,Male,Adherent,Metastatic
+ACH-000653,0.3028053356,0.2790148,Lymphoid,65,TRUE,JJN-3,JJN3_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,57,Female,Suspension,Primary
+ACH-000656,0.2143208349,5.2986474,Lymphoid,,TRUE,SU-DHL-8,SUDHL8_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",59,Male,Suspension,Metastatic
+ACH-000657,0.4851281718,0.062613584,Ovary/Fallopian Tube,40,TRUE,A2780,A2780_OVARY,Ovarian Epithelial Tumor,Endometrioid Ovarian Cancer,,Female,Adherent,Primary
+ACH-000658,0.4654151625,,Lymphoid,,FALSE,KMS-18,KMS18_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,60,Male,Suspension,Primary
+ACH-000659,0.3751773529,0.054959584,Lung,,TRUE,SCLC-21H,SCLC21H_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,46,Male,Suspension,Metastatic
+ACH-000661,0.5828349465,3.30044,Skin,44,TRUE,WM1799,WM1799_SKIN,Melanoma,Melanoma,,Male,Adherent,Primary
+ACH-000662,0.4318720222,1.1611847,Lung,47,TRUE,COR-L23,CORL23_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,62,Male,Adherent,Metastatic
+ACH-000663,0.5737381284,4.0341454,Ovary/Fallopian Tube,100,TRUE,OVTOKO,OVTOKO_OVARY,Ovarian Epithelial Tumor,Clear Cell Ovarian Cancer,78,Female,Adherent,Metastatic
+ACH-000664,0.098458441,6.088559,Lymphoid,24,TRUE,SU-DHL-1,SUDHL1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature T and NK Neoplasms,Anaplastic Large-Cell Lymphoma ALK Positive,10,Male,Suspension,""
+ACH-000666,0.8546570297,0.10452185,Lung,,TRUE,NCI-H1355,NCIH1355_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,53,Male,Suspension,Metastatic
+ACH-000667,0.556013763,0.13220435,Lung,29,TRUE,HCC-44,HCC44_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,54,Female,Adherent,Primary
+ACH-000669,0.5502320669,4.043791,Lung,,TRUE,SW 900,SW900_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,53,Male,Adherent,Primary
+ACH-000670,0.5384636064,0.078971826,Lung,,TRUE,SBC-5,SBC5_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,65,Male,Adherent,Metastatic
+ACH-000671,0.7773234263,0.13418414,Liver,36,TRUE,HuH-6,HUH6_LIVER,Hepatoblastoma,Hepatoblastoma,1,Male,Adherent,Primary
+ACH-000672,0.6052830091,2.4690447,Lung,100,TRUE,IA-LM,IALM_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,68,Male,Adherent,Metastatic
+ACH-000674,0.4784374994,0.2094646,Esophagus/Stomach,,TRUE,NUGC-4,NUGC4_STOMACH,Esophagogastric Adenocarcinoma,Diffuse Type Stomach Adenocarcinoma,35,Female,Mixed,Metastatic
+ACH-000676,0.1587508596,1.7739078,Skin,30,TRUE,LN-464,LN464_CENTRAL_NERVOUS_SYSTEM,Melanoma,Melanoma,,Unknown,Adherent,Unknown
+ACH-000677,0.5317444389,5.30446,Lung,63,TRUE,SW 1573,SW1573_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,44,Female,Adherent,Primary
+ACH-000678,0.5940953845,3.7268422,Esophagus/Stomach,,TRUE,MKN7,MKN7_STOMACH,Esophagogastric Adenocarcinoma,Tubular Stomach Adenocarcinoma,39,Male,Adherent,Metastatic
+ACH-000679,0.9883191069,0.06540412,Esophagus/Stomach,,TRUE,OE-19,OE19_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,72,Male,Adherent,Primary
+ACH-000680,0.6999877762,0.03964939,Bowel,,TRUE,SW948,SW948_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,81,Female,Mixed,Primary
+ACH-000681,0.6755401339,3.864196,Lung,22,TRUE,A549,A549_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,58,Male,Adherent,Primary
+ACH-000682,0.7842051533,3.8792646,Head and Neck,43,TRUE,SNU-1066,SNU1066_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Larynx Squamous Cell Carcinoma,62,Male,Adherent,""
+ACH-000684,0.5471506126,4.2135806,Kidney,60,TRUE,KMRC-1,KMRC1_KIDNEY,Renal Cell Carcinoma,Renal Clear Cell Carcinoma,,Male,Adherent,Primary
+ACH-000685,0.885886935,6.421641,Pancreas,35,TRUE,L3.3,L33_PANCREAS,Adenosquamous Carcinoma of the Pancreas,Adenosquamous Carcinoma of the Pancreas,77,Female,Mixed,Metastatic
+ACH-000686,0.5572111894,0.95543706,Liver,,TRUE,SNU-878,SNU878_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,54,Female,Adherent,Primary
+ACH-000687,0.4984651317,3.9731245,Lymphoid,,TRUE,CI-1,CI1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Non-Hodgkin Lymphoma,Mature B-Cell Neoplasms,38,Female,Suspension,Primary
+ACH-000688,0.8903607264,5.210638,Ovary/Fallopian Tube,130,TRUE,OV7,OV7_OVARY,Ovarian Epithelial Tumor,Mixed Ovarian Carcinoma,78,Female,Adherent,Primary
+ACH-000692,0.3738692441,4.4104834,Head and Neck,,TRUE,SNU-899,SNU899_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Larynx Squamous Cell Carcinoma,56,Male,Adherent,Primary
+ACH-000693,0.5794292614,0.054413695,Esophagus/Stomach,34,TRUE,KYSE-180,KYSE180_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,53,Male,Adherent,Primary
+ACH-000694,0.5913169549,4.1456695,Esophagus/Stomach,43,TRUE,TE-9,TE9_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,48,Male,Adherent,Metastatic
+ACH-000696,0.4938056716,3.478907,Ovary/Fallopian Tube,33.825,TRUE,OVCAR-8,OVCAR8_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,64,Female,Adherent,Primary
+ACH-000697,0.1305991151,4.808946,Lymphoid,55,TRUE,A3/KAW,A3KAW_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",68,Female,Suspension,Primary
+ACH-000698,0.3665234198,4.8233266,Lung,49,TRUE,DMS 53,DMS53_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,54,Male,Adherent,Primary
+ACH-000699,0.4770187429,0.20985383,Breast,176,TRUE,HCC1395,HCC1395_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,43,Female,Adherent,Primary
+ACH-000701,1,0.1456618,Ovary/Fallopian Tube,75,TRUE,RMUG-S,RMUGS_OVARY,Ovarian Epithelial Tumor,Mucinous Ovarian Cancer,62,Female,Adherent,Primary
+ACH-000703,0.5790442544,6.8013268,Lung,,TRUE,DMS 79,DMS79_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,65,Male,Suspension,Metastatic
+ACH-000704,0.5388605038,5.8105483,Ovary/Fallopian Tube,,TRUE,OAW42,OAW42_OVARY,Ovarian Epithelial Tumor,Serous Ovarian Cancer,46,Female,Adherent,Metastatic
+ACH-000706,0.4179357649,0.37925497,Lung,50,TRUE,EKVX,EKVX_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Male,Adherent,Primary
+ACH-000711,0.7669738113,1.468161,Breast,43,TRUE,JIMT-1,JIMT1_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,62,Female,Adherent,Metastatic
+ACH-000713,0.3977466594,5.175469,Ovary/Fallopian Tube,72,TRUE,Caov-3,CAOV3_OVARY,Ovarian Epithelial Tumor,High-Grade Serous Ovarian Cancer,54,Female,Adherent,Primary
+ACH-000714,0.6620622482,1.8300849,Lymphoid,66,TRUE,KMS-11,KMS11_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,67,Female,Suspension,Primary
+ACH-000715,0.5702162726,0.27766463,Head and Neck,,TRUE,SNU-1214,SNU1214_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Larynx Squamous Cell Carcinoma,55,Male,Adherent,""
+ACH-000716,0.4559574807,5.935264,Thyroid,35,TRUE,TT2609-C02,TT2609C02_THYROID,Well-Differentiated Thyroid Cancer,Follicular Thyroid Cancer,57,Male,Adherent,Primary
+ACH-000717,0.6049869192,5.277181,Esophagus/Stomach,,TRUE,COLO-680N,COLO680N_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,57,Female,Adherent,Primary
+ACH-000719,0.6438314237,0.087864704,Ovary/Fallopian Tube,80,TRUE,RMG-I,RMGI_OVARY,Ovarian Epithelial Tumor,Clear Cell Ovarian Cancer,34,Female,Adherent,Metastatic
+ACH-000720,0.56753448,2.3531737,Bladder/Urinary Tract,84,TRUE,TCCSUP,TCCSUP_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,67,Female,Adherent,Primary
+ACH-000721,0.492230127,0.16050848,Breast,40,TRUE,HMC-1-8,HMC18_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,35,Female,Adherent,Metastatic
+ACH-000723,0.5294381972,4.645177,Head and Neck,,TRUE,YD-10B,YD10B_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,67,Male,Adherent,""
+ACH-000724,0.7842151385,0.7199912,Bladder/Urinary Tract,50,TRUE,HT-1376,HT1376_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,58,Female,Adherent,Primary
+ACH-000726,0.8583937481,3.3216438,Esophagus/Stomach,,TRUE,TE-14,TE14_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,57,Male,Adherent,""
+ACH-000728,0.9377818979,6.601205,Lymphoid,,TRUE,KASUMI-2,KASUMI2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,15,Male,Adherent,""
+ACH-000730,0.5309216567,0.3420506,Skin,,TRUE,SK-MEL-5,SKMEL5_SKIN,Melanoma,Cutaneous Melanoma,24,Female,Adherent,Metastatic
+ACH-000732,0.5155000339,3.679176,Head and Neck,55,TRUE,PE/CA-PJ41 (clone D2),PECAPJ41CLONED2_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,67,Female,Adherent,Primary
+ACH-000733,0.5689473698,0.23438728,Lung,,TRUE,NCI-H1838,NCIH1838_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Female,Adherent,Primary
+ACH-000734,0.6181586915,4.333588,Liver,48,TRUE,JHH-5,JHH5_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,50,Male,Adherent,Primary
+ACH-000735,0.4256223571,4.5381656,Head and Neck,37,TRUE,PE/CA-PJ49,PECAPJ49_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,57,Male,Adherent,Primary
+ACH-000736,0.3339210051,4.830397,Esophagus/Stomach,50,TRUE,SNU-601,SNU601_STOMACH,Esophagogastric Adenocarcinoma,Signet Ring Cell Carcinoma of the Stomach,34,Male,Adherent,Metastatic
+ACH-000738,0.6094239252,5.7101974,CNS/Brain,42,TRUE,GB-1,GB1_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",35,Male,Adherent,Primary
+ACH-000739,0.5201480464,0.12134039,Liver,145,TRUE,Hep G2,HEPG2_LIVER,Hepatoblastoma,Hepatoblastoma,15,Male,Adherent,Primary
+ACH-000740,0.4383425818,4.0128455,Head and Neck,52,TRUE,A-253,A253_SALIVARY_GLAND,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,54,Male,Adherent,Primary
+ACH-000741,0.4329898881,1.1266822,Bladder/Urinary Tract,72,TRUE,U-BLC1,UBLC1_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,84,Female,Adherent,Primary
+ACH-000744,0.642171258,4.1881003,Lung,,TRUE,NCI-H1623,NCIH1623_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,58,Male,Adherent,Metastatic
+ACH-000746,0.3488052344,0.10036412,Esophagus/Stomach,72,TRUE,GSS,GSS_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,75,Male,Suspension,Metastatic
+ACH-000747,0.5457139,4.3821483,Lung,40,TRUE,NCI-H1703,NCIH1703_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,54,Male,Adherent,Primary
+ACH-000748,0.7637368778,4.739978,Bone,46,TRUE,SJSA-1,SJSA1_BONE,Osteosarcoma,Osteosarcoma,19,Male,Adherent,Primary
+ACH-000749,0.5277875216,4.229219,Lung,61.46,TRUE,DMS 273,DMS273_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,50,Female,Adherent,Metastatic
+ACH-000750,0.403023485,4.3726664,Skin,,TRUE,LOX IMVI,LOXIMVI_SKIN,Melanoma,Melanoma,58,Male,Adherent,Metastatic
+ACH-000751,0.4337639767,5.484335,Myeloid,,TRUE,OCI-M1,OCIM1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,62,Unknown,Suspension,Primary
+ACH-000752,0.5897691963,1.0140553,Lung,,TRUE,NCI-H196,NCIH196_LUNG,SMARCA4-deficient undifferentiated tumor,SMARCA4-deficient undifferentiated tumor,68,Male,Adherent,Metastatic
+ACH-000753,0.5399155385,1.7320695,Bladder/Urinary Tract,40,TRUE,JMSU-1,JMSU1_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,75,Male,Adherent,Metastatic
+ACH-000756,0.3798248639,4.4794183,CNS/Brain,39,TRUE,GI-1,GI1_CENTRAL_NERVOUS_SYSTEM,Diffuse Glioma,Gliosarcoma,61,Male,Adherent,Primary
+ACH-000757,0.3954319849,0.15718086,Lung,74,TRUE,A427,A427_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,52,Male,Adherent,Primary
+ACH-000758,0.7126842738,0.108789384,Esophagus/Stomach,38,TRUE,MKN74,MKN74_STOMACH,Esophagogastric Adenocarcinoma,Tubular Stomach Adenocarcinoma,37,Male,Adherent,Metastatic
+ACH-000759,0.68791379,4.153327,Breast,,TRUE,MDA-MB-175-VII,MDAMB175VII_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,56,Female,Adherent,Metastatic
+ACH-000760,0.3257624654,0.23516457,CNS/Brain,60,TRUE,LNZ308,LNZ308_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",60,Male,Adherent,Primary
+ACH-000762,0.6166275132,0.3967656,Head and Neck,42,TRUE,YD-38,YD38_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Head and Neck Squamous Cell Carcinoma,67,Male,Adherent,""
+ACH-000763,0.8477398946,5.188488,Lymphoid,54,TRUE,MM1-S,MM1S_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,45,Female,Mixed,Primary
+ACH-000764,0.4637608307,0.4451758,Esophagus/Stomach,60,TRUE,SH-10-TC,SH10TC_STOMACH,Esophagogastric Adenocarcinoma,Mucinous Stomach Adenocarcinoma,,Unknown,Adherent,Primary
+ACH-000765,0.508865823,0.5484909,Skin,50,TRUE,WM983B,WM983B_SKIN,Melanoma,Melanoma,54,Male,Adherent,Metastatic
+ACH-000766,0.399069725,1.1822537,Lung,83,TRUE,NCI-H1648,NCIH1648_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,39,Male,Adherent,Metastatic
+ACH-000768,0.5098958183,0.20828626,Breast,73.5,TRUE,MDA-MB-231,MDAMB231_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,51,Female,Adherent,Metastatic
+ACH-000769,0.5425162722,1.0474267,Lung,32,TRUE,LK-2,LK2_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,74,Male,Adherent,Primary
+ACH-000771,0.5117860078,1.1749943,Head and Neck,40,TRUE,BICR 56,BICR56_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,,Female,Adherent,Primary
+ACH-000774,0.9118366263,2.5036387,Lung,233.845,TRUE,RERF-LC-Ad2,RERFLCAD2_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Male,Adherent,Primary
+ACH-000775,0.9450180921,2.4023237,Lung,43,TRUE,NCI-H727,NCIH727_LUNG,Lung Neuroendocrine Tumor,Lung Carcinoid,65,Female,Adherent,Primary
+ACH-000776,0.5139423465,0.114175096,CNS/Brain,24,TRUE,ONS-76,ONS76_CENTRAL_NERVOUS_SYSTEM,Embryonal Tumor,"Medulloblastoma, NOS",2,Female,Adherent,Primary
+ACH-000777,0.3865513019,0.028390925,Esophagus/Stomach,25,TRUE,KYSE-30,KYSE30_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,64,Male,Adherent,Primary
+ACH-000778,0.5033678498,4.4150147,Head and Neck,55,TRUE,HSC-3,HSC3_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,64,Male,Adherent,Metastatic
+ACH-000781,0.8037464821,5.859592,Lung,36,TRUE,NCI-H2023,NCIH2023_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,26,Male,Adherent,Metastatic
+ACH-000782,0.2898203928,6.444869,Lymphoid,40,TRUE,SEM,SEM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,5,Female,Suspension,Primary
+ACH-000783,0.9251311922,0.11801413,Breast,171,TRUE,CAMA-1,CAMA1_BREAST,Invasive Breast Carcinoma,Breast Invasive Lobular Carcinoma,51,Female,Adherent,Metastatic
+ACH-000784,0.8838784357,0.03220525,Esophagus/Stomach,51,TRUE,KYSE-70,KYSE70_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,77,Male,Adherent,Primary
+ACH-000785,0.689986034,2.2842329,Lung,85,TRUE,NCI-H2126,NCIH2126_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,65,Male,Adherent,Metastatic
+ACH-000787,0.5172165785,2.7669873,Lung,48,TRUE,LXF-289,LXF289_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,62,Male,Adherent,Primary
+ACH-000788,0.4009243543,0.120889366,Skin,35,TRUE,A2058,A2058_SKIN,Melanoma,Melanoma,43,Male,Adherent,Metastatic
+ACH-000790,0.5437822374,0.096425146,Lung,47,TRUE,SHP-77,SHP77_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,54,Male,Mixed,Primary
+ACH-000791,0.6242356108,4.2928185,Lung,95,TRUE,RERF-LC-Ad1,RERFLCAD1_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,70,Male,Adherent,Primary
+ACH-000792,0.6269812298,4.532261,Kidney,44,TRUE,BFTC-909,BFTC909_KIDNEY,Renal Cell Carcinoma,Renal Cell Carcinoma,64,Male,Adherent,Primary
+ACH-000793,0.5819655641,0.37385866,Esophagus/Stomach,42,TRUE,KATO III,KATOIII_STOMACH,Esophagogastric Adenocarcinoma,Signet Ring Cell Carcinoma of the Stomach,57,Male,Mixed,Metastatic
+ACH-000794,0.2557928142,2.0456038,Head and Neck,43,TRUE,BICR 22,BICR22_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,88,Male,Adherent,Metastatic
+ACH-000796,0.5047182351,0.27473757,Ovary/Fallopian Tube,38,TRUE,MCAS,MCAS_OVARY,Ovarian Epithelial Tumor,Mucinous Ovarian Cancer,60,Female,Adherent,Primary
+ACH-000800,0.4560645612,0.06327375,Lung,54,TRUE,NCI-H446,NCIH446_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,61,Male,Adherent,Metastatic
+ACH-000802,0.6052389764,2.9492493,Bladder/Urinary Tract,46,TRUE,BFTC-905,BFTC905_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,51,Female,Adherent,Primary
+ACH-000803,0.5187127193,6.402117,Lung,,TRUE,COLO 668,COLO668_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,47,Female,Suspension,Metastatic
+ACH-000804,0.3973204265,0.011001775,Peripheral Nervous System,42.525,TRUE,NB-1,NB1_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,2,Male,Adherent,Metastatic
+ACH-000805,0.6053362523,1.5933633,Skin,66,TRUE,COLO-679,COLO679_SKIN,Melanoma,Cutaneous Melanoma,47,Female,Adherent,Metastatic
+ACH-000808,0.7467459873,0.17085315,Biliary Tract,,TRUE,HuH28,HUH28_BILIARY_TRACT,Intraductal Papillary Neoplasm of the Bile Duct,Intrahepatic Cholangiocarcinoma,37,Female,Adherent,Primary
+ACH-000809,0.6650502057,0.102134034,Esophagus/Stomach,75,TRUE,KYSE-410,KYSE410_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,51,Male,Adherent,Primary
+ACH-000810,0.627309541,0.071419455,Skin,47,TRUE,SK-MEL-30,SKMEL30_SKIN,Melanoma,Cutaneous Melanoma,67,Male,Adherent,Metastatic
+ACH-000811,0.4978027747,5.208736,Ovary/Fallopian Tube,65,TRUE,SK-OV-3,SKOV3_OVARY,Ovarian Epithelial Tumor,Serous Ovarian Cancer,64,Female,Adherent,Metastatic
+ACH-000812,0.534622719,4.730368,Skin,,TRUE,COLO-783,COLO783_SKIN,Melanoma,Melanoma,48,Female,Adherent,Metastatic
+ACH-000813,0.4098629551,0.4198452,Lung,,TRUE,T3M-10,T3M10_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,40,Male,Adherent,Metastatic
+ACH-000814,0.6664906112,3.024637,Skin,,TRUE,Hs 939.T,HS939T_SKIN,Melanoma,Melanoma,24,Female,Adherent,Primary
+ACH-000815,0.5020002724,0.5359942,Lymphoid,,TRUE,KM-H2,KMH2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Hodgkin Lymphoma,Hodgkin Lymphoma,37,Male,Suspension,Metastatic
+ACH-000816,0.5332882321,0.101009935,Lung,,TRUE,NCI-H524,NCIH524_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,63,Male,Suspension,Metastatic
+ACH-000819,0.6098218369,0.22435398,CNS/Brain,27,TRUE,LN-18,LN18_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",65,Male,Adherent,Primary
+ACH-000822,0.5423115407,5.363714,Skin,50,TRUE,SK-MEL-24,SKMEL24_SKIN,Melanoma,Melanoma,67,Male,Adherent,Metastatic
+ACH-000823,0.7559940021,0.08105324,Esophagus/Stomach,32,TRUE,KYSE-140,KYSE140_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,54,Male,Adherent,Primary
+ACH-000824,0.5216667144,5.391015,Esophagus/Stomach,54,TRUE,KYSE-510,KYSE510_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,67,Female,Adherent,Primary
+ACH-000826,0.9155992165,0.30026433,Lung,43,TRUE,CAL-12T,CAL12T_LUNG,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,,Male,Adherent,Primary
+ACH-000827,0.5158509397,4.1134753,Skin,49,TRUE,WM793,WM793_SKIN,Melanoma,Melanoma,37,Male,Adherent,Primary
+ACH-000831,0.2602866931,0.086388394,Uterus,38,TRUE,HEC-50B,HEC50B_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,,Female,Adherent,Metastatic
+ACH-000832,0.4723284498,4.5045185,Head and Neck,30,TRUE,CAL 27,CAL27_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,56,Male,Adherent,Primary
+ACH-000833,0.5858951783,5.1171966,Soft Tissue,53,TRUE,RH-30,RH30_SOFT_TISSUE,Rhabdomyosarcoma,Alveolar Rhabdomyosarcoma,17,Male,Adherent,Metastatic
+ACH-000834,0.4857978985,0.38782132,Bladder/Urinary Tract,33,TRUE,UM-UC-1,UMUC1_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,26,Male,Adherent,Metastatic
+ACH-000835,0.4084305775,4.06283,Soft Tissue,30,TRUE,GCT,GCT_SOFT_TISSUE,Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma,Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma,29,Male,Adherent,Metastatic
+ACH-000836,0.5116423683,5.0530634,Head and Neck,43,TRUE,YD-15,YD15_SALIVARY_GLAND,Head and Neck Squamous Cell Carcinoma,Oral Cavity Squamous Cell Carcinoma,39,Male,Adherent,""
+ACH-000837,0.6297812705,0.13051315,Lung,38,TRUE,NCI-H322,NCIH322_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,52,Male,Adherent,Primary
+ACH-000838,0.2656859474,0.37842396,Lymphoid,50,TRUE,AMO-1,AMO1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Plasma Cell Myeloma,64,Female,Suspension,Primary
+ACH-000839,0.5273027134,0.606102,Bladder/Urinary Tract,55,TRUE,SCaBER,SCABER_URINARY_TRACT,Bladder Squamous Cell Carcinoma,Bladder Squamous Cell Carcinoma,58,Male,Adherent,Primary
+ACH-000840,0.501017242,4.242755,Lung,73,TRUE,HCC-366,HCC366_LUNG,Non-Small Cell Lung Cancer,Lung Adenosquamous Carcinoma,80,Female,Adherent,Primary
+ACH-000841,0.3558979437,4.519114,Lung,75,TRUE,NCI-H2087,NCIH2087_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,69,Male,Adherent,Metastatic
+ACH-000842,0.5189639808,0.4887998,Bowel,,TRUE,SW 480,SW480_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,51,Male,Adherent,Primary
+ACH-000843,0.5759281406,3.7030232,Lung,30,TRUE,HARA,HARA_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,57,Male,Adherent,Metastatic
+ACH-000845,0.6100934133,0.99210346,Lung,63,TRUE,NCI-H1373,NCIH1373_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,56,Male,Adherent,Primary
+ACH-000846,0.4937291379,6.3461785,Head and Neck,50,TRUE,FaDu,FADU_UPPER_AERODIGESTIVE_TRACT,Head and Neck Squamous Cell Carcinoma,Hypopharynx Squamous Cell Carcinoma,56,Male,Adherent,Primary
+ACH-000847,0.5689361685,0.16974546,Esophagus/Stomach,31,TRUE,HGC-27,HGC27_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,,Unknown,Adherent,Metastatic
+ACH-000848,0.4232061365,0.037584644,Liver,60,TRUE,JHH-7,JHH7_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,53,Male,Adherent,Primary
+ACH-000849,0.4956107106,4.9899564,Breast,50,TRUE,MDA-MB-468,MDAMB468_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,51,Female,Adherent,Metastatic
+ACH-000852,0.8146414601,3.5469809,Lung,,TRUE,NCI-H1435,NCIH1435_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,35,Female,Mixed,Primary
+ACH-000853,0.626348283,3.937109,Lung,40,TRUE,NCI-H661,NCIH661_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,43,Male,Adherent,Metastatic
+ACH-000855,0.5296817137,0.09535735,Esophagus/Stomach,24,TRUE,KYSE-150,KYSE150_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,49,Female,Adherent,Primary
+ACH-000856,0.6679730542,1.1175288,Breast,40,TRUE,CAL-51,CAL51_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,45,Female,Adherent,Metastatic
+ACH-000858,0.6213392625,3.0084224,Lung,50,TRUE,KNS-62,KNS62_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,49,Male,Adherent,Metastatic
+ACH-000859,0.4963830497,1.4707607,Breast,48,TRUE,HCC1954,HCC1954_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,61,Female,Adherent,Primary
+ACH-000860,0.5841884446,0.24820569,Lung,76,TRUE,NCI-H358,NCIH358_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Male,Adherent,Primary
+ACH-000862,0.4245069618,3.4997566,Bladder/Urinary Tract,45,TRUE,KMBC-2,KMBC2_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,,Unknown,Adherent,Primary
+ACH-000863,0.4387671488,3.90741,CNS/Brain,,TRUE,DBTRG-05MG,DBTRG05MG_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Glioblastoma, IDH-Wildtype",59,Female,Adherent,Primary
+ACH-000865,0.1586328394,0.15164584,Esophagus/Stomach,43,TRUE,KYSE-450,KYSE450_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,59,Male,Adherent,Primary
+ACH-000866,0.3480608013,5.268996,Lung,40,TRUE,NCI-H1048,NCIH1048_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,53,Female,Adherent,Metastatic
+ACH-000867,0.6072864279,0.14094222,Lung,60,TRUE,ChaGo-K-1,CHAGOK1_LUNG,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,45,Male,Adherent,Metastatic
+ACH-000868,0.8952508482,0.099249415,Lung,,TRUE,HCC-1195,HCC1195_LUNG,Non-Small Cell Lung Cancer,Lung Adenosquamous Carcinoma,47,Male,Adherent,Primary
+ACH-000869,0.5503554937,5.48784,Lung,63,TRUE,NCI-H1568,NCIH1568_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,48,Female,Adherent,Metastatic
+ACH-000870,0.8674277089,4.94081,Lung,,TRUE,NCI-H1930,NCIH1930_LUNG,Lung Neuroendocrine Tumor,Small Cell Lung Cancer,41,Male,Mixed,Metastatic
+ACH-000872,0.309324991,6.232494,Lung,36,TRUE,HCC515,HCC515_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,39,Female,Adherent,Primary
+ACH-000873,0.4606213014,3.8767035,Esophagus/Stomach,155,TRUE,KYSE-270,KYSE270_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,79,Male,Adherent,Primary
+ACH-000875,0.4995142914,0.36969092,Lung,,TRUE,NCI-H2347,NCIH2347_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,54,Female,Mixed,Primary
+ACH-000877,0.2001648449,3.9138565,Lymphoid,,TRUE,EB1,EB1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,Burkitt Lymphoma,9,Female,Suspension,Primary
+ACH-000878,0.5493127065,5.6373525,Lung,50,TRUE,HCC-15,HCC15_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,47,Male,Adherent,Primary
+ACH-000879,0.4587242707,5.6732655,Uterus,,TRUE,MFE-296,MFE296_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,68,Female,Adherent,Primary
+ACH-000880,0.5997205766,0.19598502,Esophagus/Stomach,69,TRUE,AGS,AGS_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,54,Female,Adherent,Primary
+ACH-000881,0.5651995398,0.22857492,Skin,34,TRUE,MEL-JUSO,MELJUSO_SKIN,Melanoma,Cutaneous Melanoma,58,Female,Adherent,Primary
+ACH-000882,0.8240112525,0.06087194,Skin,68,TRUE,IGR-1,IGR1_SKIN,Melanoma,Melanoma,42,Male,Adherent,Metastatic
+ACH-000883,0.4853511113,4.6363287,CNS/Brain,,TRUE,SW 1783,SW1783_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant, Grade 3",68,Male,Adherent,Primary
+ACH-000884,0.5471491277,3.6557753,Skin,45,TRUE,MDA-MB-435S,MDAMB435S_SKIN,Melanoma,Melanoma,31,Unknown,Adherent,Metastatic
+ACH-000885,0.4939006183,0.18056801,Ovary/Fallopian Tube,46,TRUE,TOV-21G,TOV21G_OVARY,Ovarian Epithelial Tumor,Clear Cell Ovarian Cancer,62,Female,Adherent,Primary
+ACH-000886,0.4003588172,1.0342932,Lung,55,TRUE,NCI-H2009,NCIH2009_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,68,Female,Adherent,Metastatic
+ACH-000888,0.837278045,5.1494017,Lung,73,TRUE,NCI-H1793,NCIH1793_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,52,Female,Adherent,Primary
+ACH-000890,0.5297705406,4.296222,Lung,51,TRUE,SW 1271,SW1271_LUNG,SMARCA4-deficient undifferentiated tumor,SMARCA4-deficient undifferentiated tumor,69,Male,Adherent,Primary
+ACH-000891,0.5155572483,6.321605,Lung,,TRUE,HCC-1438,HCC1438_LUNG,Non-Small Cell Lung Cancer,Large Cell Lung Carcinoma,43,Male,Adherent,Primary
+ACH-000892,0.6294352002,0.099689744,Lung,,TRUE,NCI-H1563,NCIH1563_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Male,Adherent,Primary
+ACH-000893,0.6914096022,6.066834,Lung,,TRUE,NCI-H1651,NCIH1651_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,71,Male,Adherent,Primary
+ACH-000895,0.5552810291,0.14907202,Bowel,,TRUE,CL-34,CL34_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,,Female,Adherent,Primary
+ACH-000896,0.3460344998,5.8566546,Bladder/Urinary Tract,57,TRUE,647-V,647V_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,59,Male,Adherent,Primary
+ACH-000897,0.5108893047,5.0414577,Thyroid,,TRUE,FTC-238,FTC238_THYROID,Well-Differentiated Thyroid Cancer,Follicular Thyroid Cancer,42,Male,Adherent,Metastatic
+ACH-000898,0.6004475823,0.31230387,Esophagus/Stomach,80,TRUE,SNU-719,SNU719_STOMACH,Esophagogastric Adenocarcinoma,Tubular Stomach Adenocarcinoma,53,Male,Mixed,Primary
+ACH-000899,0.569994917,0.20421836,Skin,35,TRUE,WM88,WM88_SKIN,Melanoma,Melanoma,,Male,Unknown,Metastatic
+ACH-000900,0.4996198464,3.2509313,Lung,78.965,TRUE,NCI-H23,NCIH23_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,51,Male,Adherent,Primary
+ACH-000901,0.4835194166,5.3628626,Lung,49.2,TRUE,HCC-1359,HCC1359_LUNG,Non-Small Cell Lung Cancer,Giant Cell Carcinoma of the Lung,55,Female,Adherent,Primary
+ACH-000902,0.5681655092,1.3032138,Breast,,TRUE,CAL-148,CAL148_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,58,Female,Mixed,Metastatic
+ACH-000903,0.4752322714,4.81577,Thyroid,64,TRUE,FTC-133,FTC133_THYROID,Well-Differentiated Thyroid Cancer,Follicular Thyroid Cancer,42,Male,Adherent,Metastatic
+ACH-000905,0.4437900996,2.1361618,Bladder/Urinary Tract,36,TRUE,5637,5637_URINARY_TRACT,Bladder Urothelial Carcinoma,Bladder Urothelial Carcinoma,68,Male,Mixed,Primary
+ACH-000906,0.4130436302,4.608283,Ovary/Fallopian Tube,38,TRUE,ES-2,ES2_OVARY,Ovarian Epithelial Tumor,Clear Cell Ovarian Cancer,47,Female,Adherent,Primary
+ACH-000909,0.4042551072,0.11452028,Uterus,,TRUE,JHUEM-2,JHUEM2_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,62,Female,Mixed,Primary
+ACH-000910,0.3175461406,0.39324376,Breast,38,TRUE,MDA-MB-453,MDAMB453_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,48,Female,Adherent,Metastatic
+ACH-000911,0.3984063165,4.7724714,Esophagus/Stomach,50,TRUE,NUGC-3,NUGC3_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,72,Male,Adherent,Metastatic
+ACH-000913,0.4151152191,6.1249213,Uterus,50,TRUE,ESS-1,ESS1_ENDOMETRIUM,Uterine Sarcoma/Mesenchymal,Endometrial Stromal Sarcoma,76,Female,Adherent,Primary
+ACH-000914,0.2023929351,0.15130162,Lymphoid,45,TRUE,HT,HT_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",70,Male,Suspension,Metastatic
+ACH-000915,0.6469660977,3.8083336,Skin,35,TRUE,IPC-298,IPC298_SKIN,Melanoma,Cutaneous Melanoma,64,Female,Adherent,Primary
+ACH-000916,0.6745775288,3.3772917,Lung,83,TRUE,NCI-H1573,NCIH1573_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,35,Female,Adherent,Metastatic
+ACH-000917,0.7131861998,2.9482925,Esophagus/Stomach,48,TRUE,TE-4,TE4_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,Esophageal Squamous Cell Carcinoma,48,Male,Adherent,""
+ACH-000918,0.5878752572,5.9835935,Lymphoid,,TRUE,MOLT-16,MOLT16_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,5,Female,Suspension,Primary
+ACH-000919,0.4487808,0.42578048,Esophagus/Stomach,70,TRUE,IM95,IM95_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,63,Male,Mixed,Primary
+ACH-000920,0.2128974702,6.830433,Myeloid,35,TRUE,CML-T1,CMLT1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",36,Female,Suspension,Primary
+ACH-000921,0.4737282491,4.6225204,Lung,31,TRUE,NCI-H157-DM,NCIH157DM_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,59,Male,Adherent,Metastatic
+ACH-000922,0.356449332,6.2327914,Lymphoid,60,TRUE,RCH-ACV,RCHACV_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,8,Female,Suspension,""
+ACH-000924,0.798977043,0.49492347,Lung,47,TRUE,NCI-H2172,NCIH2172_LUNG,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,,Female,Adherent,Primary
+ACH-000926,0.6900515082,0.11833713,Bowel,27,TRUE,HT-55,HT55_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,,Unknown,Adherent,Primary
+ACH-000927,0.9220088746,0.3195428,Breast,,TRUE,BT-474,BT474_BREAST,Invasive Breast Carcinoma,Breast Invasive Ductal Carcinoma,60,Female,Adherent,Primary
+ACH-000929,0.7102459013,0.6680556,Lung,60,TRUE,NCI-H2110,NCIH2110_LUNG,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,,Unknown,Adherent,Metastatic
+ACH-000932,0.1685867508,0.13678987,Esophagus/Stomach,25,TRUE,SNU-1,SNU1_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,44,Male,Suspension,Metastatic
+ACH-000934,0.5241969805,4.3544664,Breast,,TRUE,MDA-MB-361,MDAMB361_BREAST,Invasive Breast Carcinoma,Invasive Breast Carcinoma,40,Female,Adherent,Metastatic
+ACH-000935,0.2722879785,4.4422865,Bowel,32,TRUE,MDST8,MDST8_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,,Unknown,Adherent,Primary
+ACH-000936,0.6768751035,0.66683567,Ovary/Fallopian Tube,80,TRUE,EFO-27,EFO27_OVARY,Ovarian Epithelial Tumor,Mucinous Ovarian Cancer,36,Female,Adherent,Metastatic
+ACH-000937,0.2535665917,6.5013866,Lymphoid,87,TRUE,PF-382,PF382_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,6,Female,Suspension,""
+ACH-000938,0.2922295334,6.7775116,Lymphoid,24,TRUE,NALM-6,NALM6_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,19,Male,Suspension,Primary
+ACH-000939,0.4631625759,4.4215198,Uterus,43,TRUE,SK-UT-1,SKUT1_SOFT_TISSUE,Uterine Sarcoma/Mesenchymal,Uterine Leiomyosarcoma,75,Female,Adherent,Primary
+ACH-000940,0.4734891931,0.022951521,Uterus,,TRUE,AN3 CA,AN3CA_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,55,Female,Adherent,Metastatic
+ACH-000941,0.7859630457,0.10774812,Uterus,75,TRUE,HEC-1-B,HEC1B_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,71,Female,Adherent,Primary
+ACH-000942,0.5064948323,3.8407855,Lymphoid,,TRUE,HPB-ALL,HPBALL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,14,Male,Suspension,Primary
+ACH-000943,0.5639645255,0.060557947,Bowel,40,TRUE,RKO,RKO_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,,Unknown,Adherent,Primary
+ACH-000945,0.5360016299,4.5218425,Lung,,TRUE,NCI-H650,NCIH650_LUNG,Non-Small Cell Lung Cancer,Lung Adenocarcinoma,,Male,Suspension,Metastatic
+ACH-000946,0.4685318371,0.09840069,Uterus,80,TRUE,HEC-265,HEC265_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,59,Female,Adherent,Primary
+ACH-000947,0.5309120018,0.15395705,Ovary/Fallopian Tube,32,TRUE,OVK18,OVK18_OVARY,Ovarian Epithelial Tumor,Endometrioid Ovarian Cancer,49,Female,Adherent,Metastatic
+ACH-000948,0.5340131623,0.06524279,Esophagus/Stomach,56,TRUE,23132/87,2313287_STOMACH,Esophagogastric Adenocarcinoma,Stomach Adenocarcinoma,72,Male,Adherent,Primary
+ACH-000950,0.6779893534,0.11861222,Bowel,52,TRUE,LoVo,LOVO_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,56,Male,Adherent,Metastatic
+ACH-000954,0.6355026564,0.3187206,Uterus,,TRUE,HEC-1-A,HEC1A_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,71,Female,Adherent,Primary
+ACH-000955,0.5029585524,0.63052195,Bowel,,TRUE,SNU-407,SNU407_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,37,Male,Adherent,Metastatic
+ACH-000956,0.5066443336,4.914818,Prostate,,TRUE,22Rv1,22RV1_PROSTATE,Prostate Adenocarcinoma,Prostate Adenocarcinoma,,Male,Adherent,Primary
+ACH-000957,0.5932215596,0.013889556,Bowel,62,TRUE,LS 180,LS180_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,58,Female,Adherent,Primary
+ACH-000958,0.6521416602,0.34579262,Bowel,87,TRUE,SW48,SW48_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,83,Female,Mixed,Primary
+ACH-000959,0.4760275543,0.5181151,Bowel,,TRUE,SNU-C4,SNUC4_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,35,Male,Adherent,Primary
+ACH-000961,0.6533320135,0.11788916,Uterus,42,TRUE,Ishikawa (Heraklio) 02 ER-,ISHIKAWAHERAKLIO02ER_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,39,Female,Unknown,Primary
+ACH-000962,0.4218078589,6.8251114,Ovary/Fallopian Tube,,TRUE,OC 314,OC314_OVARY,Ovarian Epithelial Tumor,Serous Ovarian Cancer,39,Female,Adherent,Metastatic
+ACH-000963,0.5356380703,0.07735376,Bowel,92,TRUE,CCK-81,CCK81_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,62,Female,Adherent,Metastatic
+ACH-000964,0.4929269861,7.0826707,Lymphoid,,TRUE,MOLT-3,MOLT3_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,19,Male,Suspension,Primary
+ACH-000965,0.4790171533,0.07741256,Uterus,50,TRUE,RL95-2,RL952_ENDOMETRIUM,Endometrial Carcinoma,Uterine Adenosquamous Carcinoma,65,Female,Adherent,Primary
+ACH-000966,0.4811636891,0.074932836,Ovary/Fallopian Tube,,TRUE,IGROV1,IGROV1_OVARY,Ovarian Epithelial Tumor,Endometrioid Ovarian Cancer,47,Female,Adherent,Primary
+ACH-000967,0.695208185,0.061311696,Bowel,,TRUE,SNU-C2A,SNUC2A_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,43,Female,Adherent,Primary
+ACH-000968,0.7905314449,0.0690188,Skin,54,TRUE,COLO 792,COLO792_SKIN,Melanoma,Melanoma,62,Male,Adherent,Metastatic
+ACH-000970,0.679033192,0.2852128,Bowel,,TRUE,SNU-C5,SNUC5_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,77,Female,Adherent,Primary
+ACH-000971,0.4919329953,0.074461594,Bowel,,TRUE,HCT 116,HCT116_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,48,Male,Adherent,Primary
+ACH-000972,0.6116057767,0.050692536,Uterus,108,TRUE,HEC-151,HEC151_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,,Female,Adherent,Primary
+ACH-000973,0.2894646349,6.3342714,Bladder/Urinary Tract,47,TRUE,639-V,639V_URINARY_TRACT,Urethral Cancer,Urethral Urothelial Carcinoma,69,Male,Adherent,Primary
+ACH-000974,0.599182396,0.17304426,Uterus,36,TRUE,SNG-M,SNGM_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,52,Female,Adherent,Metastatic
+ACH-000976,0.5944822399,0.073395245,Biliary Tract,41,TRUE,HuCCT1,HUCCT1_BILIARY_TRACT,Intraductal Papillary Neoplasm of the Bile Duct,Intrahepatic Cholangiocarcinoma,56,Male,Adherent,Metastatic
+ACH-000977,0.6084201977,0.25754777,Prostate,36,TRUE,LNCaP clone FGC,LNCAPCLONEFGC_PROSTATE,Prostate Adenocarcinoma,Prostate Adenocarcinoma,50,Male,Adherent,Metastatic
+ACH-000978,1,0.15298942,Uterus,100,TRUE,EN,EN_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,50,Female,Adherent,Primary
+ACH-000979,0.4917493948,4.493327,Prostate,,TRUE,DU 145,DU145_PROSTATE,Prostate Adenocarcinoma,Prostate Adenocarcinoma,69,Male,Adherent,Metastatic
+ACH-000981,0.5243130404,6.0961037,Lymphoid,67.2,TRUE,DND-41,DND41_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,13,Male,Suspension,Primary
+ACH-000982,0.3497166021,0.07070531,Bowel,,TRUE,GP2d,GP2D_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,71,Female,Adherent,Primary
+ACH-000983,0.3984773565,0.49958315,Myeloid,98,TRUE,KCL-22,KCL22_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Myeloproliferative Neoplasms,"Chronic Myeloid Leukemia, BCR-ABL1+",32,Female,Suspension,""
+ACH-000984,0.598899058,0.81969434,Uterus,50,TRUE,HEC-6,HEC6_ENDOMETRIUM,Endometrial Carcinoma,Uterine Adenosquamous Carcinoma,48,Female,Adherent,Primary
+ACH-000985,0.5946485297,0.15845466,Bowel,,TRUE,LS411N,LS411N_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,32,Male,Adherent,Primary
+ACH-000986,0.2112819325,0.21991132,Bowel,46,TRUE,HT115,HT115_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,,Unknown,Adherent,Primary
+ACH-000987,0.641526825,0.6551375,Skin,,TRUE,MeWo,MEWO_SKIN,Melanoma,Cutaneous Melanoma,78,Male,Adherent,Metastatic
+ACH-000988,0.5535191831,0.017367521,Uterus,68,TRUE,MFE-319,MFE319_ENDOMETRIUM,Endometrial Carcinoma,Uterine Adenosquamous Carcinoma,81,Female,Adherent,Primary
+ACH-000990,0.6565301321,0.24245983,Uterus,,TRUE,HEC-108,HEC108_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,,Female,Adherent,Primary
+ACH-000991,0.630882151,0.45699534,Bowel,,TRUE,SNU-81,SNU81_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,53,Male,Adherent,Primary
+ACH-000993,0.1094027533,0.25528318,Uterus,72,TRUE,JHUEM-7,JHUEM7_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,58,Female,Adherent,Primary
+ACH-000994,0.629219206,2.17882,Uterus,78,TRUE,HEC-59,HEC59_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,,Female,Adherent,Primary
+ACH-000995,0.3003441922,5.41687,Lymphoid,60,TRUE,JURKAT,JURKAT_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia/Lymphoma,T-Cell Acute Lymphoblastic Leukemia,14,Male,Suspension,Primary
+ACH-000996,0.502713522,1.9499532,Uterus,50,TRUE,HEC-251,HEC251_ENDOMETRIUM,Endometrial Carcinoma,Endometrial Carcinoma,53,Female,Adherent,Primary
+ACH-000997,0.5914326954,0.08209078,Bowel,,TRUE,HCT-15,HCT15_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,67,Male,Adherent,Primary
+ACH-000998,0.803507978,0.16989037,Bowel,,TRUE,CW-2,CW2_LARGE_INTESTINE,Colorectal Adenocarcinoma,Colon Adenocarcinoma,55,Female,Adherent,Primary
+ACH-001001,0.2525610997,3.8872132,Bone,46,TRUE,143B,143B_BONE,Osteosarcoma,Osteosarcoma,13,Female,Adherent,Primary
+ACH-001016,0.6323326969,3.8707001,CNS/Brain,,TRUE,Becker,BECKER_CENTRAL_NERVOUS_SYSTEM,Adult-Type Diffuse Glioma,"Astrocytoma, IDH-Mutant",57,Male,Adherent,Primary
+ACH-001020,0.3833991398,0.04372945,CNS/Brain,42,TRUE,BT-16,BT16_SOFT_TISSUE,Embryonal Tumor,Atypical Teratoid/Rhabdoid Tumor,2,Male,Adherent,""
+ACH-001022,0.1253007617,6.9835067,Bone,,TRUE,CB-AGPN,CBAGPN_BONE,Ewing Sarcoma,Ewing Sarcoma,,Female,Unknown,Primary
+ACH-001024,0.5786201565,1.6200843,Skin,,TRUE,CHL-1,CHL1_SKIN,Melanoma,Melanoma,36,Female,Adherent,Metastatic
+ACH-001028,0.2069145798,0.08086228,CNS/Brain,39.75,TRUE,CHLA-06-ATRT,CHLA06ATRT_SOFT_TISSUE,Embryonal Tumor,Atypical Teratoid/Rhabdoid Tumor,0,Female,Mixed,""
+ACH-001029,0.3299975966,6.6077237,Bone,20,TRUE,CHLA-10,CHLA10_BONE,Ewing Sarcoma,Ewing Sarcoma,14,Female,Adherent,""
+ACH-001033,0.6757366074,0.008366409,CNS/Brain,32,TRUE,CHLA-57,CHLA57_BONE,Embryonal Tumor,Primitive Neuroectodermal Tumor,,Unknown,Suspension,Unknown
+ACH-001038,0.4015839078,7.119771,Bone,60,TRUE,COG-E-352,COGE352_BONE,Ewing Sarcoma,Ewing Sarcoma,17,Male,Mixed,""
+ACH-001050,0.4496072093,0.96873444,Soft Tissue,70,TRUE,CW9019,CW9019_SOFT_TISSUE,Rhabdomyosarcoma,Alveolar Rhabdomyosarcoma,,Male,Adherent,""
+ACH-001059,0.4841833628,0.012690234,Soft Tissue,,TRUE,DL,DL_SOFT_TISSUE,Rhabdoid Cancer,Extrarenal Rhabdoid Cancer,1,Male,Unknown,""
+ACH-001075,0.4829381969,4.2386036,Lung,24,TRUE,NCI-H292,NCIH292_LUNG,Non-Small Cell Lung Cancer,Mucoepidermoid Carcinoma of the Lung,32,Female,Adherent,Metastatic
+ACH-001096,0.2194635397,0.04733038,Soft Tissue,32,TRUE,JR,JR_SOFT_TISSUE,Rhabdomyosarcoma,Alveolar Rhabdomyosarcoma,,Unknown,Adherent,""
+ACH-001099,0.2853804447,0,Soft Tissue,34,TRUE,KD,KD_SOFT_TISSUE,Rhabdoid Cancer,Extrarenal Rhabdoid Cancer,0,Female,Adherent,""
+ACH-001106,0.146574724,5.9054065,Lymphoid,,TRUE,KOPN-8,KOPN8_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Acute Lymphoblastic Leukemia,B-Cell Acute Lymphoblastic Leukemia,0,Female,Suspension,Primary
+ACH-001113,0.6927101643,0,Lung,,TRUE,LC-1/sq-SF,LC1SQSF_LUNG,Non-Small Cell Lung Cancer,Lung Squamous Cell Carcinoma,69,Male,Adherent,Primary
+ACH-001128,0.4634113583,1.7198844,Soft Tissue,54,TRUE,MON,MON_SOFT_TISSUE,Rhabdoid Cancer,Extrarenal Rhabdoid Cancer,0,Male,Adherent,""
+ACH-001129,0.9625212904,6.3713217,Myeloid,40,TRUE,MONO-MAC-1,MONOMAC1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Monoblastic/Monocytic Leukemia,64,Male,Suspension,Primary
+ACH-001145,0.4651010207,6.625709,Ovary/Fallopian Tube,40,TRUE,OC 316,OC316_OVARY,Ovarian Epithelial Tumor,Serous Ovarian Cancer,60,Female,Adherent,Metastatic
+ACH-001148,0.5943028796,2.730666,Lymphoid,,TRUE,OCILY-132,OCILY132_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Mature B-Cell Neoplasms,"Diffuse Large B-Cell Lymphoma, NOS",28,Female,Suspension,""
+ACH-001164,0.6482663538,0.015885737,Soft Tissue,50,TRUE,CCLF_PEDS_0003_T,CCLFPEDS0003T_SOFT_TISSUE,Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma,Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma,,Male,Adherent,""
+ACH-001190,0.6457021914,0,Skin,100,TRUE,SK-MEL-2,SKMEL2_SKIN,Melanoma,Melanoma,60,Male,Adherent,Metastatic
+ACH-001192,0.4699511555,8.382408,Bone,65,TRUE,SK-NEP-1,SKNEP1_BONE,Ewing Sarcoma,Ewing Sarcoma,25,Female,Suspension,Metastatic
+ACH-001193,0.4728924809,6.726736,Bone,34,TRUE,SK-PN-DW,SKPNDW_BONE,Ewing Sarcoma,Ewing Sarcoma,17,Male,Adherent,""
+ACH-001196,0.694570414,4.2261233,Soft Tissue,60,TRUE,SMS-CTR,SMSCTR_SOFT_TISSUE,Rhabdomyosarcoma,Embryonal Rhabdomyosarcoma,1,Male,Adherent,""
+ACH-001200,0.9176498273,0.1500735,Kidney,,TRUE,STM91-01,STM9101_SOFT_TISSUE,Rhabdoid Cancer,Rhabdoid Cancer,0,Male,Adherent,Metastatic
+ACH-001205,0.1661109231,6.547354,Bone,57,TRUE,TC-32,TC32_BONE,Ewing Sarcoma,Ewing Sarcoma,17,Female,Adherent,Primary
+ACH-001210,0.2181167164,3.492007,Kidney,,TRUE,TTC-1240,TTC1240_SOFT_TISSUE,Rhabdoid Cancer,Rhabdoid Cancer,0,Female,Adherent,Metastatic
+ACH-001211,0.3771946018,4.560727,Soft Tissue,40,TRUE,TTC-549,TTC549_SOFT_TISSUE,Rhabdoid Cancer,Extrarenal Rhabdoid Cancer,6,Female,Adherent,""
+ACH-001212,0.4393748921,,Soft Tissue,,FALSE,TTC-642,TTC642_SOFT_TISSUE,Rhabdoid Cancer,Extrarenal Rhabdoid Cancer,1,Female,Adherent,""
+ACH-001232,0.4230947348,5.5287275,CNS/Brain,42,TRUE,UW228,UW228_CENTRAL_NERVOUS_SYSTEM,Embryonal Tumor,"Medulloblastoma, NOS",9,Male,Adherent,Primary
+ACH-001239,0.526467968,5.8385105,Skin,60,TRUE,WM-266-4,WM2664_SKIN,Melanoma,Melanoma,55,Female,Adherent,Metastatic
+ACH-001283,0.2590005182,6.1696525,Bone,60,TRUE,TC-106,TC106_BONE,Ewing Sarcoma,Ewing Sarcoma,19,Male,Adherent,Metastatic
+ACH-001289,0.7757805511,3.2881901,CNS/Brain,76,TRUE,COG-AR-359,COGAR359_SOFT_TISSUE,Embryonal Tumor,Atypical Teratoid/Rhabdoid Tumor,,Male,Suspension,""
+ACH-001300,0.3428823253,0.14897314,Peripheral Nervous System,42,TRUE,CHLA-15,CHLA15_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,1,Female,Mixed,Primary
+ACH-001301,0.6631587807,0.020236911,Peripheral Nervous System,73,TRUE,COG-N-278,COGN278_AUTONOMIC_GANGLIA,Neuroblastoma,Neuroblastoma,4,Unknown,Adherent,Unknown
+ACH-001306,0.5067908793,2.6986763,Thyroid,57,TRUE,8305C,8305C_THYROID,Anaplastic Thyroid Cancer,Anaplastic Thyroid Cancer,67,Female,Adherent,Primary
+ACH-001307,0.4811408271,5.8433685,Thyroid,96,TRUE,8505C,8505C_THYROID,Anaplastic Thyroid Cancer,Anaplastic Thyroid Cancer,78,Female,Adherent,Primary
+ACH-001310,0.4986157978,5.0690317,Kidney,60,TRUE,HA1E,HA1E_KIDNEY,Non-Cancerous,Immortalized Embyonic Kidney Cells,,Male,Adherent,""
+ACH-001318,0.6685763523,0.11497596,Liver,85,TRUE,PLC/PRF/5,PLCPRF5_LIVER,Hepatocellular Carcinoma,Hepatocellular Carcinoma,24,Male,Adherent,Primary
+ACH-001321,0.5817289366,0.3551708,Thyroid,,TRUE,TT,TT_THYROID,Medullary Thyroid Cancer,Medullary Thyroid Cancer,77,Female,Adherent,Primary
+ACH-001431,0.3856748962,6.923363,Bone,38,TRUE,TC-205,TC205_BONE,Ewing Sarcoma,Ewing Sarcoma,,Unknown,Adherent,Primary
+ACH-001656,0.5109931897,0.1416852,Myeloid,50,TRUE,SKNO-1,SKNO1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,Acute Myeloid Leukemia,22,Male,Suspension,Metastatic
+ACH-001740,0.7216609415,,Soft Tissue,96,FALSE,RH28,RH28_SOFT_TISSUE,Rhabdomyosarcoma,Alveolar Rhabdomyosarcoma,17,Male,Adherent,Metastatic
+ACH-001745,0.8387942588,0,Soft Tissue,44,TRUE,RhJT,RHJT_SOFT_TISSUE,Rhabdomyosarcoma,Alveolar Rhabdomyosarcoma,,Male,Adherent,""
+ACH-001750,0.2742195029,5.9799247,Soft Tissue,39,TRUE,TTC442,TTC442_SOFT_TISSUE,Rhabdomyosarcoma,Embryonal Rhabdomyosarcoma,10,Male,Adherent,""
+ACH-001751,0.8125397416,1.3693436,Soft Tissue,,TRUE,Rh36,RH36_SOFT_TISSUE,Rhabdomyosarcoma,Embryonal Rhabdomyosarcoma,15,Male,Adherent,""
+ACH-001765,0.6487854396,0.1937074,Soft Tissue,24,TRUE,Rh4,RH4_SOFT_TISSUE,Rhabdomyosarcoma,Alveolar Rhabdomyosarcoma,7,Female,Adherent,Metastatic
