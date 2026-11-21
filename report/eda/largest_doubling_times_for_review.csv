@@ -1,0 +1,11 @@
+"ModelID","cell_line_name","lineage_raw","primary_disease","subtype","auc_irinotecan","slfn11","doubling_time"
+"ACH-000774","RERF-LC-Ad2","Lung","Non-Small Cell Lung Cancer","Lung Adenocarcinoma",0.9118366263,2.5036387,233.845
+"ACH-000699","HCC1395","Breast","Invasive Breast Carcinoma","Breast Invasive Ductal Carcinoma",0.4770187429,0.20985383,176
+"ACH-000783","CAMA-1","Breast","Invasive Breast Carcinoma","Breast Invasive Lobular Carcinoma",0.9251311922,0.11801413,171
+"ACH-000207","Detroit 562","Head and Neck","Head and Neck Squamous Cell Carcinoma","Oropharynx Squamous Cell Carcinoma",0.4451230536,3.0092702,165
+"ACH-000604","KYO-1","Myeloid","Myeloproliferative Neoplasms","Chronic Myeloid Leukemia, BCR-ABL1+",0.3454782822,5.085348,165
+"ACH-000576","KMS-27","Lymphoid","Mature B-Cell Neoplasms","Plasma Cell Myeloma",0.3109140023,4.8316846,163
+"ACH-000873","KYSE-270","Esophagus/Stomach","Esophageal Squamous Cell Carcinoma","Esophageal Squamous Cell Carcinoma",0.4606213014,3.8767035,155
+"ACH-000739","Hep G2","Liver","Hepatoblastoma","Hepatoblastoma",0.5201480464,0.12134039,145
+"ACH-000078","MHH-NB-11","Peripheral Nervous System","Neuroblastoma","Neuroblastoma",0.315016593,0.1365891,142
+"ACH-000019","MCF-7","Breast","Invasive Breast Carcinoma","Invasive Breast Carcinoma",0.7431422452,0.14649491,140
