@@ -1,0 +1,26 @@
+"lineage","n_total","n_dt_available","n_dt_missing","pct_all","pct_available","pct_missing"
+"Lung",115,81,34,16.1,15.3,18.6
+"Lymphoid",61,30,31,8.5,5.6,16.9
+"CNS/Brain",54,44,10,7.6,8.3,5.5
+"Esophagus/Stomach",51,40,11,7.1,7.5,6
+"Skin",45,33,12,6.3,6.2,6.6
+"Bowel",38,21,17,5.3,4,9.3
+"Pancreas",36,27,9,5,5.1,4.9
+"Ovary/Fallopian Tube",34,28,6,4.8,5.3,3.3
+"Myeloid",32,23,9,4.5,4.3,4.9
+"Breast",30,24,6,4.2,4.5,3.3
+"Head and Neck",29,25,4,4.1,4.7,2.2
+"Uterus",27,20,7,3.8,3.8,3.8
+"Bone",26,23,3,3.6,4.3,1.6
+"Kidney",25,16,9,3.5,3,4.9
+"Bladder/Urinary Tract",24,22,2,3.4,4.1,1.1
+"Soft Tissue",21,18,3,2.9,3.4,1.6
+"Liver",21,19,2,2.9,3.6,1.1
+"Peripheral Nervous System",13,12,1,1.8,2.3,0.5
+"Pleura",10,9,1,1.4,1.7,0.5
+"Thyroid",9,7,2,1.3,1.3,1.1
+"Biliary Tract",6,5,1,0.8,0.9,0.5
+"Prostate",4,2,2,0.6,0.4,1.1
+"Cervix",1,0,1,0.1,0,0.5
+"Ampulla of Vater",1,1,0,0.1,0.2,0
+"Fibroblast",1,1,0,0.1,0.2,0
