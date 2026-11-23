@@ -40,15 +40,31 @@ dat <- dat[primary_disease != "Non-Cancerous"]
 steps$non_cancer_removed <- nrow(dat)
 
 
+# Verify that all 3 non-cancer cell lines were removed
+cat("Non-cancer lines identified:", nrow(non_cancer), "\n")
+cat("Non-cancer lines remaining:",
+    sum(dat$primary_disease == "Non-Cancerous"), "\n")
+
+# Check whether any of the 3 ModelIDs remain
+dat[ModelID %in% non_cancer$ModelID, .(ModelID, cell_line_name, primary_disease)]
+
+# Stop execution if any non-cancer lines remain
+stopifnot(
+  nrow(non_cancer) == 3,
+  !any(dat$ModelID %in% non_cancer$ModelID)
+)
+
+
 # Merge rare cancer types into "Other" 
 # Counted AFTER removing non-cancer lines (Fibroblast disappears)
 type_n <- dat[, .N, by = lineage_raw]
 rare   <- type_n[N < min_type_n, lineage_raw]
 
+
 dat[, cancer_type := fifelse(lineage_raw %in% rare, "Other", lineage_raw)]
 
 
-# 4. SLFN11 groups 
+# SLFN11 groups 
 dat[, slfn11_group := fifelse(slfn11 < slfn11_cutoff, "Absent", "Present")]
 dat[, slfn11_group_cut2 := fifelse(slfn11 < slfn11_cutoff_sens, "Low", "High")]
 
