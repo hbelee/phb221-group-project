@@ -1,0 +1,4 @@
+"model","slfn11_term","scale","n","estimate","se","ci_lower","ci_upper","p_value","adjusted_r2","aic","direction"
+"Main: continuous SLFN11 + cancer type","slfn11","AUC change per 1-unit log2(TPM+1) SLFN11",711,-0.0128752966484491,0.00302572016650386,-0.0188160198138367,-0.00693457348306153,2.37641616967748e-05,0.10791047472805,-495.959327874098,"Higher SLFN11 -> Lower AUC (more sensitive)"
+"M1: SLFN11 group + cancer type","slfn11_groupPresent","Present vs Absent",711,-0.0323617532965973,0.0146545596886678,-0.0611346329517632,-0.00358887364143146,0.0275510072635585,0.090924615315102,-482.548780053396,"Higher SLFN11 -> Lower AUC (more sensitive)"
+"M2: SLFN11 cutoff group + cancer type","slfn11_group_cut2High","High vs Low",711,-0.0410111658592306,0.014200653552995,-0.0688928425786609,-0.0131294891398003,0.00399869215988347,0.0954336669590191,-486.084144610733,"Higher SLFN11 -> Lower AUC (more sensitive)"
