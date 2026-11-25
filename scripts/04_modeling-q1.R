@@ -1,4 +1,4 @@
-# Q1. Main regression and diagnostics
+# Install in your bash : install.packages(c("lmtest", "sandwich"))
 
 # Q1. Main regression and diagnostics
 # Model: AUC ~ SLFN11 + cancer type
@@ -185,3 +185,106 @@ if (requireNamespace("car", quietly = TRUE)) {
 } else {
   message("Install the 'car' package to calculate VIF.")
 }
+
+
+# 10. Heteroscedasticity and robust inference -------------------------
+library(lmtest)
+library(sandwich)
+
+cat("\n--- Breusch-Pagan Test ---\n")
+bp <- lmtest::bptest(model_q1)
+print(bp)
+
+# HC3 robust standard errors
+vcov_hc3 <- sandwich::vcovHC(model_q1, type = "HC3")
+
+hc3_results <- lmtest::coeftest(
+  model_q1,
+  vcov. = vcov_hc3
+)
+
+cat("\n--- HC3 Robust Inference ---\n")
+print(hc3_results)
+
+# Extract SLFN11 results
+b <- hc3_results["slfn11", "Estimate"]
+se_hc3 <- hc3_results["slfn11", "Std. Error"]
+p_hc3 <- hc3_results["slfn11", "Pr(>|t|)"]
+
+critical_t <- qt(0.975, df.residual(model_q1))
+
+robust_summary <- data.frame(
+  model = "Q1_Main_HC3",
+  n = nobs(model_q1),
+  beta_slfn11 = b,
+  se_hc3 = se_hc3,
+  ci_lower = b - critical_t * se_hc3,
+  ci_upper = b + critical_t * se_hc3,
+  p_value = p_hc3
+)
+
+print(robust_summary)
+
+write.csv(
+  robust_summary,
+  file.path(output_dir, "q1_hc3_results.csv"),
+  row.names = FALSE
+)
+
+# 11. Influence sensitivity analysis ---------------------------------
+
+# Identify the top 5 observations by Cook's distance
+top5_ids <- head(diagnostic_data$ModelID, 5)
+
+cat("\n--- Top 5 influential observations ---\n")
+print(top5_ids)
+
+# Refit without these observations (sensitivity analysis only)
+dat_sensitivity <- dat[
+  !(dat$ModelID %in% top5_ids),
+]
+
+model_sensitivity <- lm(
+  auc_irinotecan ~ slfn11 + cancer_type,
+  data = dat_sensitivity
+)
+
+# Compare SLFN11 coefficients
+sensitivity_results <- data.frame(
+  model = c("Original", "Without_Top5_Cooks"),
+  n = c(nobs(model_q1), nobs(model_sensitivity)),
+  beta_slfn11 = c(
+    coef(model_q1)["slfn11"],
+    coef(model_sensitivity)["slfn11"]
+  ),
+  p_value = c(
+    coef(summary(model_q1))["slfn11", "Pr(>|t|)"],
+    coef(summary(model_sensitivity))["slfn11", "Pr(>|t|)"]
+  )
+)
+
+print(sensitivity_results)
+
+write.csv(
+  sensitivity_results,
+  file.path(output_dir, "q1_influence_sensitivity.csv"),
+  row.names = FALSE
+)
+
+# Important: original data and main model remain unchanged
+
+# 12. Inspect large studentized residuals -----------------------------
+
+flagged_residuals <- subset(
+  diagnostic_data,
+  abs(studentized_residual) > 3
+)
+
+cat("\n--- Observations with |Studentized residual| > 3 ---\n")
+print(flagged_residuals)
+
+write.csv(
+  flagged_residuals,
+  file.path(output_dir, "q1_flagged_residuals.csv"),
+  row.names = FALSE
+)
