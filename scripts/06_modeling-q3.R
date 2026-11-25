@@ -283,7 +283,9 @@ write.csv(
 
 # Helper function
 interaction_test <- function(additive, interaction, label) {
+  
   a <- anova(additive, interaction)
+  
   data.frame(
     comparison  = label,
     f_statistic = a$F[2],
