@@ -446,42 +446,206 @@ print(
   )
 )
 
-# WLS 
+# 16. Exploratory WLS: cancer-type-specific variances --------------------
 
+# 1. Confirm group sizes
+group_counts <- table(dat$cancer_type)
 
-# Exploratory nonlinear model comparisons
-
-# Existing linear model
-m_linear <- model_q1
-
-# Quadratic model
-m_quad <- lm(
-  auc_irinotecan ~ slfn11 + I(slfn11^2) + cancer_type,
-  data = dat
+stopifnot(
+  nrow(dat) == 711,
+  all(group_counts >= 10)
 )
 
-# Natural cubic spline model
-m_spline <- lm(
-  auc_irinotecan ~ splines::ns(slfn11, df = 3) + cancer_type,
-  data = dat
+# 2. Estimate residual variance within each cancer type
+#    using the original OLS model
+group_var <- tapply(
+  residuals(model_q1),
+  dat$cancer_type,
+  var
 )
 
-# Model fit summaries
-data.frame(
-  Model = c("Linear", "Quadratic", "Spline"),
-  Adjusted_R2 = c(
-    summary(m_linear)$adj.r.squared,
-    summary(m_quad)$adj.r.squared,
-    summary(m_spline)$adj.r.squared
+stopifnot(
+  !anyNA(group_var),
+  all(group_var > 0)
+)
+
+# 3. Create inverse-variance weights
+w_raw <- 1 / unname(
+  group_var[as.character(dat$cancer_type)]
+)
+
+# Normalize weights to have mean 1
+# (Does not change the WLS coefficient estimates)
+w <- w_raw / mean(w_raw)
+
+# Save group-level variance and weight information
+weight_summary <- data.frame(
+  cancer_type = names(group_var),
+  n = as.integer(group_counts[names(group_var)]),
+  residual_sd = sqrt(as.numeric(group_var)),
+  residual_variance = as.numeric(group_var),
+  relative_weight = as.numeric(1 / group_var) / mean(w_raw)
+)
+
+weight_summary <- weight_summary[
+  order(weight_summary$residual_sd, decreasing = TRUE),
+]
+
+cat("\n--- Cancer-type WLS weights ---\n")
+print(weight_summary, row.names = FALSE)
+
+write.csv(
+  weight_summary,
+  file.path(output_dir, "q1_wls_weights_by_cancer_type.csv"),
+  row.names = FALSE
+)
+
+
+# 4. Fit WLS using the same 711 observations
+model_wls <- lm(
+  auc_irinotecan ~ slfn11 + cancer_type,
+  data = dat,
+  weights = w
+)
+
+cat("\n--- WLS Model Summary ---\n")
+print(summary(model_wls))
+
+
+# 5. Compare OLS and WLS, including HC3 inference
+ols_hc3 <- lmtest::coeftest(
+  model_q1,
+  vcov. = sandwich::vcovHC(model_q1, type = "HC3")
+)
+
+wls_hc3 <- lmtest::coeftest(
+  model_wls,
+  vcov. = sandwich::vcovHC(model_wls, type = "HC3")
+)
+
+wls_standard <- coef(summary(model_wls))
+
+comparison <- data.frame(
+  model = c("OLS_HC3", "WLS_Standard_SE", "WLS_HC3"),
+  n = c(nobs(model_q1), nobs(model_wls), nobs(model_wls)),
+  beta_slfn11 = c(
+    coef(model_q1)["slfn11"],
+    coef(model_wls)["slfn11"],
+    coef(model_wls)["slfn11"]
+  ),
+  se = c(
+    ols_hc3["slfn11", "Std. Error"],
+    wls_standard["slfn11", "Std. Error"],
+    wls_hc3["slfn11", "Std. Error"]
+  ),
+  p_value = c(
+    ols_hc3["slfn11", "Pr(>|t|)"],
+    wls_standard["slfn11", "Pr(>|t|)"],
+    wls_hc3["slfn11", "Pr(>|t|)"]
   )
 )
 
-# Conventional nested F-test
-# Interpret cautiously because heteroscedasticity was detected.
-anova(m_linear, m_quad)
+# Approximate 95% confidence intervals
+critical_t <- qt(0.975, df.residual(model_wls))
 
-# HC3 robust test for the quadratic term
-lmtest::coeftest(
-  m_quad,
-  vcov. = sandwich::vcovHC(m_quad, type = "HC3")
+comparison$ci_lower <- comparison$beta_slfn11 -
+  critical_t * comparison$se
+
+comparison$ci_upper <- comparison$beta_slfn11 +
+  critical_t * comparison$se
+
+cat("\n--- OLS vs WLS Comparison ---\n")
+print(comparison, row.names = FALSE)
+
+write.csv(
+  comparison,
+  file.path(output_dir, "q1_ols_vs_wls.csv"),
+  row.names = FALSE
 )
+
+
+# 6. WLS diagnostic plots
+# Weighted residuals reflect the variance weights
+weighted_residuals <- sqrt(w) * residuals(model_wls)
+
+png(
+  file.path(output_dir, "q1_wls_diagnostics.png"),
+  width = 1800,
+  height = 850,
+  res = 150
+)
+
+par(mfrow = c(1, 2))
+
+plot(
+  fitted(model_wls),
+  weighted_residuals,
+  xlab = "WLS Fitted AUC",
+  ylab = "Weighted Residuals",
+  main = "WLS: Weighted Residuals vs Fitted",
+  pch = 16,
+  col = rgb(0.2, 0.5, 0.7, 0.45)
+)
+
+abline(h = 0, col = "red", lty = 2)
+
+qqnorm(
+  weighted_residuals,
+  main = "WLS: Q-Q of Weighted Residuals"
+)
+
+qqline(weighted_residuals, col = "red")
+
+dev.off()
+
+cat("\nWLS analysis completed.\n")
+
+# Weighted residual variability by cancer type
+
+wls_weighted_residuals <- sqrt(w) * residuals(model_wls)
+
+wls_residual_sd <- tapply(
+  wls_weighted_residuals,
+  dat$cancer_type,
+  sd
+)
+
+print(sort(wls_residual_sd, decreasing = TRUE))
+
+
+# # Exploratory nonlinear model comparisons
+
+# # Existing linear model
+# m_linear <- model_q1
+
+# # Quadratic model
+# m_quad <- lm(
+#   auc_irinotecan ~ slfn11 + I(slfn11^2) + cancer_type,
+#   data = dat
+# )
+
+# # Natural cubic spline model
+# m_spline <- lm(
+#   auc_irinotecan ~ splines::ns(slfn11, df = 3) + cancer_type,
+#   data = dat
+# )
+
+# # Model fit summaries
+# data.frame(
+#   Model = c("Linear", "Quadratic", "Spline"),
+#   Adjusted_R2 = c(
+#     summary(m_linear)$adj.r.squared,
+#     summary(m_quad)$adj.r.squared,
+#     summary(m_spline)$adj.r.squared
+#   )
+# )
+
+# # Conventional nested F-test
+# # Interpret cautiously because heteroscedasticity was detected.
+# anova(m_linear, m_quad)
+
+# # HC3 robust test for the quadratic term
+# lmtest::coeftest(
+#   m_quad,
+#   vcov. = sandwich::vcovHC(m_quad, type = "HC3")
+# )
