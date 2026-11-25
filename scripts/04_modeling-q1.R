@@ -288,3 +288,40 @@ write.csv(
   file.path(output_dir, "q1_flagged_residuals.csv"),
   row.names = FALSE
 )
+
+# Exploratory nonlinear model comparisons
+
+# Existing linear model
+m_linear <- model_q1
+
+# Quadratic model
+m_quad <- lm(
+  auc_irinotecan ~ slfn11 + I(slfn11^2) + cancer_type,
+  data = dat
+)
+
+# Natural cubic spline model
+m_spline <- lm(
+  auc_irinotecan ~ splines::ns(slfn11, df = 3) + cancer_type,
+  data = dat
+)
+
+# Model fit summaries
+data.frame(
+  Model = c("Linear", "Quadratic", "Spline"),
+  Adjusted_R2 = c(
+    summary(m_linear)$adj.r.squared,
+    summary(m_quad)$adj.r.squared,
+    summary(m_spline)$adj.r.squared
+  )
+)
+
+# Conventional nested F-test
+# Interpret cautiously because heteroscedasticity was detected.
+anova(m_linear, m_quad)
+
+# HC3 robust test for the quadratic term
+lmtest::coeftest(
+  m_quad,
+  vcov. = sandwich::vcovHC(m_quad, type = "HC3")
+)
