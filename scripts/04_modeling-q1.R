@@ -289,6 +289,166 @@ write.csv(
   row.names = FALSE
 )
 
+# 13. Q-Q comparison: original vs. without two flagged cell lines
+
+flagged_ids <- c("ACH-000728", "ACH-001129")
+
+dat_without2 <- dat[
+  !(dat$ModelID %in% flagged_ids),
+]
+
+model_without2 <- lm(
+  auc_irinotecan ~ slfn11 + cancer_type,
+  data = dat_without2
+)
+
+png(
+  file.path(output_dir, "q1_qq_sensitivity.png"),
+  width = 1800,
+  height = 850,
+  res = 150
+)
+
+par(mfrow = c(1, 2))
+
+qqnorm(
+  rstandard(model_q1),
+  main = "Original (n = 711)"
+)
+qqline(rstandard(model_q1), col = "red")
+
+qqnorm(
+  rstandard(model_without2),
+  main = "Without 2 flagged lines (n = 709)"
+)
+qqline(rstandard(model_without2), col = "red")
+
+dev.off()
+
+# Check whether the SLFN11 coefficient changes
+print(c(
+  Original = coef(model_q1)["slfn11"],
+  Without_2 = coef(model_without2)["slfn11"]
+))
+
+# 14. Residual distribution by cancer type ----------------------------
+
+png(
+  file.path(output_dir, "q1_residuals_by_cancer_type.png"),
+  width = 2000,
+  height = 1500,
+  res = 170
+)
+
+# Leave enough room for long cancer type labels
+par(mar = c(5, 15, 4, 2))
+
+boxplot(
+  residuals(model_q1) ~ dat$cancer_type,
+  horizontal = TRUE,
+  las = 1,
+  col = "lightblue",
+  border = "gray40",
+  main = "Residuals by Cancer Type",
+  xlab = "Residuals (Observed AUC - Predicted AUC)",
+  ylab = "",
+  outline = TRUE
+)
+
+# Reference line at residual = 0
+abline(v = 0, col = "red", lty = 2, lwd = 2)
+
+dev.off()
+
+cat("\nResidual boxplot saved to:\n")
+cat(file.path(output_dir, "q1_residuals_by_cancer_type.png"), "\n")
+
+# 15. Residual variability by cancer type ------------------------------
+
+residual_data <- data.frame(
+  cancer_type = dat$cancer_type,
+  residual = residuals(model_q1)
+)
+
+residual_sd <- aggregate(
+  residual ~ cancer_type,
+  data = residual_data,
+  FUN = sd
+)
+
+names(residual_sd)[2] <- "residual_sd"
+
+residual_n <- as.data.frame(
+  table(dat$cancer_type)
+)
+
+names(residual_n) <- c("cancer_type", "n")
+
+residual_summary <- merge(
+  residual_n,
+  residual_sd,
+  by = "cancer_type"
+)
+
+residual_summary <- residual_summary[
+  order(residual_summary$residual_sd, decreasing = TRUE),
+]
+
+print(residual_summary, row.names = FALSE)
+
+write.csv(
+  residual_summary,
+  file.path(output_dir, "q1_residual_variance_by_cancer_type.csv"),
+  row.names = FALSE
+)
+
+# Breusch-Pagan test with cancer type as variance predictors
+cat("\n--- BP Test: Variance by Cancer Type ---\n")
+
+print(
+  lmtest::bptest(
+    model_q1,
+    varformula = ~ cancer_type,
+    data = dat
+  )
+)
+
+# Additional heteroscedasticity sensitivity check
+
+flagged_ids <- c("ACH-000728", "ACH-001129")
+
+dat_without2 <- dat[
+  !(dat$ModelID %in% flagged_ids),
+]
+
+model_without2 <- lm(
+  auc_irinotecan ~ slfn11 + cancer_type,
+  data = dat_without2
+)
+
+cat("\n--- BP Test: Full sample ---\n")
+
+print(
+  lmtest::bptest(
+    model_q1,
+    varformula = ~ cancer_type,
+    data = dat
+  )
+)
+
+cat("\n--- BP Test: Without 2 flagged lines ---\n")
+
+print(
+  lmtest::bptest(
+    model_without2,
+    varformula = ~ cancer_type,
+    data = dat_without2
+  )
+)
+
+# WLS 
+
+
 # Exploratory nonlinear model comparisons
 
 # Existing linear model
