@@ -1,0 +1,20 @@
+"slfn11_version","term","coefficient","kept"
+"Continuous SLFN11","slfn11:cancer_typeBladder/Urinary Tract",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeBone",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeBowel",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeBreast",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeCNS/Brain",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeEsophagus/Stomach",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeHead and Neck",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeKidney",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeLiver",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeLymphoid",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeMyeloid",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeOther",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeOvary/Fallopian Tube",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typePancreas",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typePeripheral Nervous System",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typePleura",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeSkin",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeSoft Tissue",0,FALSE
+"Continuous SLFN11","slfn11:cancer_typeUterus",0,FALSE

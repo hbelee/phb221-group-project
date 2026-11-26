@@ -1,0 +1,2 @@
+"comparison","f_stat","df_num","df_den","p_value","adj_r2_base","adj_r2_full","adj_r2_change","aic_change"
+"M1 (Present vs Absent) vs M6 (3 groups)",14.1719973037575,1,689,0.000181063671286453,0.090924615315102,0.107953647418053,0.0170290321029508,-12.4761397089336

@@ -1,0 +1,39 @@
+"slfn11_version","term","coefficient","kept"
+"SLFN11 3 groups","slfn11_group3High:cancer_typeBladder/Urinary Tract",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeBladder/Urinary Tract",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeBone",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeBone",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeBowel",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeBowel",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeBreast",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeBreast",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeCNS/Brain",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeCNS/Brain",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeEsophagus/Stomach",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeEsophagus/Stomach",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeHead and Neck",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeHead and Neck",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeKidney",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeKidney",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeLiver",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeLiver",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeLymphoid",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeLymphoid",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeMyeloid",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeMyeloid",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeOther",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeOther",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeOvary/Fallopian Tube",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeOvary/Fallopian Tube",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typePancreas",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typePancreas",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typePeripheral Nervous System",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typePeripheral Nervous System",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typePleura",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typePleura",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeSkin",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeSkin",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeSoft Tissue",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeSoft Tissue",0,FALSE
+"SLFN11 3 groups","slfn11_group3High:cancer_typeUterus",0,FALSE
+"SLFN11 3 groups","slfn11_group3Intermediate:cancer_typeUterus",0,FALSE

@@ -336,3 +336,123 @@ Residual standard error: 0.1693 on 672 degrees of freedom
 Multiple R-squared:  0.143,	Adjusted R-squared:  0.09455 
 F-statistic: 2.951 on 38 and 672 DF,  p-value: 2.104e-08
 
+
+--- Model 6: slfn11_group3 + cancer_type ---
+
+Call:
+lm(formula = auc_irinotecan ~ slfn11_group3 + cancer_type, data = dat)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.46044 -0.10121 -0.01059  0.09487  0.54378 
+
+Coefficients:
+                                      Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                           0.587526   0.018443  31.857  < 2e-16 ***
+slfn11_group3High                    -0.056062   0.015823  -3.543 0.000422 ***
+slfn11_group3Intermediate             0.011028   0.018536   0.595 0.552053    
+cancer_typeBladder/Urinary Tract     -0.021957   0.037984  -0.578 0.563415    
+cancer_typeBone                      -0.108294   0.037090  -2.920 0.003617 ** 
+cancer_typeBowel                     -0.034855   0.032317  -1.079 0.281164    
+cancer_typeBreast                     0.026576   0.034504   0.770 0.441425    
+cancer_typeCNS/Brain                 -0.010985   0.027876  -0.394 0.693644    
+cancer_typeEsophagus/Stomach          0.001124   0.028486   0.039 0.968541    
+cancer_typeHead and Neck             -0.051243   0.035026  -1.463 0.143926    
+cancer_typeKidney                     0.037541   0.037804   0.993 0.321036    
+cancer_typeLiver                      0.040837   0.040107   1.018 0.308946    
+cancer_typeLymphoid                  -0.137460   0.027036  -5.084 4.76e-07 ***
+cancer_typeMyeloid                   -0.067045   0.034013  -1.971 0.049105 *  
+cancer_typeOther                      0.029871   0.039926   0.748 0.454616    
+cancer_typeOvary/Fallopian Tube      -0.033005   0.032802  -1.006 0.314673    
+cancer_typePancreas                   0.068964   0.032155   2.145 0.032324 *  
+cancer_typePeripheral Nervous System -0.034388   0.049730  -0.691 0.489487    
+cancer_typePleura                     0.065712   0.055691   1.180 0.238429    
+cancer_typeSkin                       0.020640   0.029551   0.698 0.485119    
+cancer_typeSoft Tissue               -0.086525   0.039886  -2.169 0.030399 *  
+cancer_typeUterus                    -0.066335   0.036339  -1.825 0.068364 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.168 on 689 degrees of freedom
+Multiple R-squared:  0.1343,	Adjusted R-squared:  0.108 
+F-statistic: 5.092 on 21 and 689 DF,  p-value: 2.129e-12
+
+
+--- Model 7: slfn11_group3 * cancer_type ---
+
+Call:
+lm(formula = auc_irinotecan ~ slfn11_group3 * cancer_type, data = dat)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.41921 -0.10549 -0.00354  0.08586  0.52578 
+
+Coefficients: (1 not defined because of singularities)
+                                                                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                                                     0.563864   0.027201  20.729  < 2e-16 ***
+slfn11_group3High                                              -0.028538   0.036581  -0.780 0.435593    
+slfn11_group3Intermediate                                       0.058613   0.040953   1.431 0.152845    
+cancer_typeBladder/Urinary Tract                                0.093024   0.079770   1.166 0.243979    
+cancer_typeBone                                                 0.034677   0.121648   0.285 0.775687    
+cancer_typeBowel                                               -0.007578   0.040231  -0.188 0.850661    
+cancer_typeBreast                                               0.032535   0.052424   0.621 0.535072    
+cancer_typeCNS/Brain                                           -0.029006   0.052424  -0.553 0.580247    
+cancer_typeEsophagus/Stomach                                    0.013977   0.041346   0.338 0.735428    
+cancer_typeHead and Neck                                       -0.050990   0.088142  -0.579 0.563126    
+cancer_typeKidney                                               0.076431   0.068968   1.108 0.268179    
+cancer_typeLiver                                                0.089359   0.053877   1.659 0.097682 .  
+cancer_typeLymphoid                                            -0.257990   0.073662  -3.502 0.000493 ***
+cancer_typeMyeloid                                             -0.070535   0.073662  -0.958 0.338645    
+cancer_typeOther                                                0.143155   0.068968   2.076 0.038316 *  
+cancer_typeOvary/Fallopian Tube                                 0.030620   0.055525   0.551 0.581503    
+cancer_typePancreas                                             0.101245   0.048927   2.069 0.038910 *  
+cancer_typePeripheral Nervous System                           -0.009802   0.057411  -0.171 0.864489    
+cancer_typePleura                                               0.073121   0.122456   0.597 0.550635    
+cancer_typeSkin                                                 0.096994   0.051131   1.897 0.058272 .  
+cancer_typeSoft Tissue                                         -0.082901   0.065227  -1.271 0.204195    
+cancer_typeUterus                                              -0.041023   0.047114  -0.871 0.384234    
+slfn11_group3High:cancer_typeBladder/Urinary Tract             -0.174406   0.107924  -1.616 0.106577    
+slfn11_group3Intermediate:cancer_typeBladder/Urinary Tract     -0.148381   0.097280  -1.525 0.127667    
+slfn11_group3High:cancer_typeBone                              -0.176059   0.128915  -1.366 0.172504    
+slfn11_group3Intermediate:cancer_typeBone                       0.266672   0.209409   1.273 0.203312    
+slfn11_group3High:cancer_typeBowel                             -0.255460   0.174165  -1.467 0.142921    
+slfn11_group3Intermediate:cancer_typeBowel                     -0.029476   0.090439  -0.326 0.744583    
+slfn11_group3High:cancer_typeBreast                            -0.013032   0.080440  -0.162 0.871353    
+slfn11_group3Intermediate:cancer_typeBreast                     0.009654   0.087762   0.110 0.912439    
+slfn11_group3High:cancer_typeCNS/Brain                          0.022498   0.064796   0.347 0.728544    
+slfn11_group3Intermediate:cancer_typeCNS/Brain                  0.038153   0.087762   0.435 0.663901    
+slfn11_group3High:cancer_typeEsophagus/Stomach                 -0.001606   0.064669  -0.025 0.980197    
+slfn11_group3Intermediate:cancer_typeEsophagus/Stomach         -0.024373   0.081629  -0.299 0.765354    
+slfn11_group3High:cancer_typeHead and Neck                     -0.008465   0.100621  -0.084 0.932981    
+slfn11_group3Intermediate:cancer_typeHead and Neck             -0.006036   0.108768  -0.055 0.955765    
+slfn11_group3High:cancer_typeKidney                            -0.003682   0.085809  -0.043 0.965782    
+slfn11_group3Intermediate:cancer_typeKidney                    -0.280667   0.122744  -2.287 0.022538 *  
+slfn11_group3High:cancer_typeLiver                             -0.088438   0.090483  -0.977 0.328729    
+slfn11_group3Intermediate:cancer_typeLiver                     -0.125875   0.133785  -0.941 0.347116    
+slfn11_group3High:cancer_typeLymphoid                           0.134668   0.082019   1.642 0.101092    
+slfn11_group3Intermediate:cancer_typeLymphoid                   0.106975   0.091496   1.169 0.242760    
+slfn11_group3High:cancer_typeMyeloid                            0.014905   0.084551   0.176 0.860127    
+slfn11_group3Intermediate:cancer_typeMyeloid                   -0.239439   0.185688  -1.289 0.197691    
+slfn11_group3High:cancer_typeOther                             -0.159936   0.088943  -1.798 0.072610 .  
+slfn11_group3Intermediate:cancer_typeOther                     -0.189422   0.122744  -1.543 0.123260    
+slfn11_group3High:cancer_typeOvary/Fallopian Tube              -0.049703   0.075429  -0.659 0.510172    
+slfn11_group3Intermediate:cancer_typeOvary/Fallopian Tube      -0.178614   0.086803  -2.058 0.040017 *  
+slfn11_group3High:cancer_typePancreas                          -0.034586   0.073042  -0.474 0.636010    
+slfn11_group3Intermediate:cancer_typePancreas                  -0.079806   0.085719  -0.931 0.352190    
+slfn11_group3High:cancer_typePeripheral Nervous System         -0.012026   0.178916  -0.067 0.946430    
+slfn11_group3Intermediate:cancer_typePeripheral Nervous System -0.075094   0.179861  -0.418 0.676441    
+slfn11_group3High:cancer_typePleura                            -0.019103   0.138233  -0.138 0.890128    
+slfn11_group3Intermediate:cancer_typePleura                           NA         NA      NA       NA    
+slfn11_group3High:cancer_typeSkin                              -0.096045   0.067959  -1.413 0.158053    
+slfn11_group3Intermediate:cancer_typeSkin                      -0.147655   0.079770  -1.851 0.064620 .  
+slfn11_group3High:cancer_typeSoft Tissue                       -0.015470   0.094178  -0.164 0.869576    
+slfn11_group3Intermediate:cancer_typeSoft Tissue                0.008485   0.099387   0.085 0.931989    
+slfn11_group3High:cancer_typeUterus                            -0.070605   0.099233  -0.712 0.477023    
+slfn11_group3Intermediate:cancer_typeUterus                    -0.015640   0.100926  -0.155 0.876898    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1677 on 652 degrees of freedom
+Multiple R-squared:  0.1841,	Adjusted R-squared:  0.1115 
+F-statistic: 2.537 on 58 and 652 DF,  p-value: 1.69e-08
+
