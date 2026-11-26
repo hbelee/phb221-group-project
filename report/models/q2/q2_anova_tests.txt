@@ -1,0 +1,21 @@
+=== ANOVA 1: Unadjusted (n = 711) vs. + cancer_type (n = 711) ===
+Analysis of Variance Table
+
+Model 1: auc_irinotecan ~ slfn11
+Model 2: auc_irinotecan ~ slfn11 + cancer_type
+  Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+1    709 21.310                                  
+2    690 19.479 19    1.8304 3.4125 1.423e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+=== ANOVA 2: DT subset without log2_doubling_time vs. with log2_doubling_time (n = 528) ===
+Analysis of Variance Table
+
+Model 1: auc_irinotecan ~ slfn11 + cancer_type
+Model 2: auc_irinotecan ~ slfn11 + cancer_type + log2_doubling_time
+  Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+1    507 13.204                                  
+2    506 12.905  1   0.29978 11.755 0.0006564 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
