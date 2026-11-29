@@ -612,7 +612,191 @@ wls_residual_sd <- tapply(
 
 print(sort(wls_residual_sd, decreasing = TRUE))
 
+# 17. HC3 confidence intervals for sensitivity models ------------
 
+# Model A: Exclude 2 large studentized residuals
+dat_no2 <- dat[
+  !(dat$ModelID %in% c("ACH-000728", "ACH-001129")),
+]
+
+model_no2 <- lm(
+  auc_irinotecan ~ slfn11 + cancer_type,
+  data = dat_no2
+)
+
+
+# Model B: Exclude observations with Cook's D > 4/n
+# Use Cook's distances from the ORIGINAL OLS model
+
+stopifnot(nrow(dat) == nobs(model_q1))
+
+cooks_d <- cooks.distance(model_q1)
+
+flagged48 <- which(
+  cooks_d > 4 / nobs(model_q1)
+)
+
+dat_no48 <- dat[-flagged48, , drop = FALSE]
+
+model_no48 <- lm(
+  auc_irinotecan ~ slfn11 + cancer_type,
+  data = dat_no48
+)
+
+
+# Function to extract HC3-robust estimates and CIs
+get_hc3_ci <- function(model, model_name) {
+
+  result <- lmtest::coeftest(
+    model,
+    vcov. = sandwich::vcovHC(model, type = "HC3")
+  )
+
+  beta <- result["slfn11", "Estimate"]
+  se   <- result["slfn11", "Std. Error"]
+  p    <- result["slfn11", "Pr(>|t|)"]
+
+  tcrit <- qt(0.975, df = df.residual(model))
+
+  data.frame(
+    model = model_name,
+    n = nobs(model),
+    beta = beta,
+    hc3_se = se,
+    ci_lower = beta - tcrit * se,
+    ci_upper = beta + tcrit * se,
+    p_value = p
+  )
+}
+
+
+# Compare both sensitivity analyses
+sensitivity_ci <- rbind(
+  get_hc3_ci(model_no2, "Drop 2 large residuals"),
+  get_hc3_ci(model_no48, "Drop 48 Cook's D > 4/n")
+)
+
+print(sensitivity_ci, row.names = FALSE)
+
+write.csv(
+  sensitivity_ci,
+  file.path(output_dir, "q1_additional_sensitivity_ci.csv"),
+  row.names = FALSE
+)
+
+# 18. Recheck Slide Results: Main, Cook's D, WLS ----------------
+
+# ------------------------------------------------------------
+# 1. Main OLS model (HC3)
+# ------------------------------------------------------------
+
+model_main <- model_q1
+
+
+# ------------------------------------------------------------
+# 2. Drop top-5 Cook's distance observations
+# ------------------------------------------------------------
+
+# Cook's D from original OLS model
+cooks_d <- cooks.distance(model_q1)
+
+# Identify the 5 largest Cook's D observations
+top5_idx <- order(cooks_d, decreasing = TRUE)[1:5]
+
+cat("\n--- Top 5 Cook's D Observations ---\n")
+
+print(data.frame(
+  cell_line = dat$cell_line_name[top5_idx],
+  cooks_d = cooks_d[top5_idx]
+))
+
+# Exclude the 5 observations
+dat_no5 <- dat[-top5_idx, , drop = FALSE]
+
+model_no5 <- lm(
+  auc_irinotecan ~ slfn11 + cancer_type,
+  data = dat_no5
+)
+
+
+# ------------------------------------------------------------
+# 3. Refit WLS with cancer-type-specific variance weights
+# ------------------------------------------------------------
+
+# Estimate within-cancer-type residual variances from OLS
+group_var <- tapply(
+  residuals(model_q1),
+  dat$cancer_type,
+  var
+)
+
+# Match group variance to each observation
+w_raw <- 1 / unname(
+  group_var[as.character(dat$cancer_type)]
+)
+
+# Normalize to mean 1
+w <- w_raw / mean(w_raw)
+
+model_wls_check <- lm(
+  auc_irinotecan ~ slfn11 + cancer_type,
+  data = dat,
+  weights = w
+)
+
+
+# ------------------------------------------------------------
+# 4. Function: HC3 coefficient, SE, 95% CI, p-value
+# ------------------------------------------------------------
+
+extract_hc3 <- function(model, label) {
+
+  robust_table <- lmtest::coeftest(
+    model,
+    vcov. = sandwich::vcovHC(model, type = "HC3")
+  )
+
+  beta <- robust_table["slfn11", "Estimate"]
+  se <- robust_table["slfn11", "Std. Error"]
+  p <- robust_table["slfn11", "Pr(>|t|)"]
+
+  df <- df.residual(model)
+  tcrit <- qt(0.975, df)
+
+  data.frame(
+    Model = label,
+    N = nobs(model),
+    Beta = beta,
+    HC3_SE = se,
+    CI_lower = beta - tcrit * se,
+    CI_upper = beta + tcrit * se,
+    P_value = p
+  )
+}
+
+
+# ------------------------------------------------------------
+# 5. Combine results
+# ------------------------------------------------------------
+
+slide_results <- rbind(
+  extract_hc3(model_main, "1b Main OLS + HC3"),
+  extract_hc3(model_no5, "3c Drop top-5 Cook's D + HC3"),
+  extract_hc3(model_wls_check, "3d WLS + HC3")
+)
+
+cat("\n========== SLIDE RESULTS ==========\n")
+print(slide_results, row.names = FALSE, digits = 9)
+
+write.csv(
+  slide_results,
+  file.path(output_dir, "q1_slide_results_verified.csv"),
+  row.names = FALSE
+)
+
+cat("\nSlide results saved.\n")
+
+# # Last :
 # # Exploratory nonlinear model comparisons
 
 # # Existing linear model
