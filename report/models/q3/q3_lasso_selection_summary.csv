@@ -1,0 +1,4 @@
+"slfn11_version","lambda_used","lambda_value","n_interaction_terms","n_kept_lambda_min","n_kept_lambda_1se","n_kept_used","cancer_types_kept","f_stat","df_num","df_den","p_value","adj_r2_additive","adj_r2_selected"
+"Continuous SLFN11","lambda.1se",0.00324126778186354,19,4,0,0,"none",NA,NA,NA,NA,NA,NA
+"SLFN11 group (Present vs Absent)","lambda.1se",0.003310532427513,19,0,0,0,"none",NA,NA,NA,NA,NA,NA
+"SLFN11 3 groups","lambda.1se",0.010476844561508,38,5,0,0,"none",NA,NA,NA,NA,NA,NA

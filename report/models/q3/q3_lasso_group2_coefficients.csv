@@ -1,0 +1,20 @@
+"slfn11_version","term","coefficient","kept"
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeBladder/Urinary Tract",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeBone",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeBowel",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeBreast",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeCNS/Brain",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeEsophagus/Stomach",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeHead and Neck",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeKidney",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeLiver",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeLymphoid",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeMyeloid",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeOther",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeOvary/Fallopian Tube",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typePancreas",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typePeripheral Nervous System",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typePleura",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeSkin",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeSoft Tissue",0,FALSE
+"SLFN11 group (Present vs Absent)","slfn11_groupPresent:cancer_typeUterus",0,FALSE
