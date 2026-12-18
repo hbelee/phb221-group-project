@@ -1,0 +1,9 @@
+"model","term","df","f_value","p_value"
+"Main: continuous SLFN11 + cancer type","slfn11",1,18.1074363948796,2.37641616967767e-05
+"Main: continuous SLFN11 + cancer type","cancer_type",19,3.41249749553797,1.42316807227164e-06
+"M1: SLFN11 group + cancer type","slfn11_group",1,4.87661575393182,0.0275510072635623
+"M1: SLFN11 group + cancer type","cancer_type",19,4.0041018002049,2.84394576214856e-08
+"M2: SLFN11 cutoff group + cancer type","slfn11_group_cut2",1,8.34041319159632,0.00399869215988331
+"M2: SLFN11 cutoff group + cancer type","cancer_type",19,3.93491447645642,4.52133464270145e-08
+"M6: SLFN11 3 groups + cancer type","slfn11_group3",2,9.57085346331006,7.94551741613725e-05
+"M6: SLFN11 3 groups + cancer type","cancer_type",19,3.78070434546384,1.26589211706294e-07
